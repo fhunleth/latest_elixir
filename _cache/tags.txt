@@ -238304,7 +238304,7 @@
 1.18.2-erlang-27.3-alpine-3.20.6	
 1.18.2-erlang-27.3-alpine-3.20.8	
 1.18.2-erlang-27.3-alpine-3.20.9	
-1.18.2-erlang-27.3-alpine-3.21.3	amd64,arm64
+1.18.2-erlang-27.3-alpine-3.21.3	amd64
 1.18.2-erlang-27.3-alpine-3.21.5	
 1.18.2-erlang-27.3-alpine-3.21.6	
 1.18.2-erlang-27.3-alpine-3.21.7	
@@ -238410,7 +238410,7 @@
 1.18.2-erlang-27.3-debian-trixie-20260518	
 1.18.2-erlang-27.3-debian-trixie-20260518-slim	
 1.18.2-erlang-27.3-debian-trixie-20260610	
-1.18.2-erlang-27.3-debian-trixie-20260610-slim	
+1.18.2-erlang-27.3-debian-trixie-20260610-slim	amd64
 1.18.2-erlang-27.3-ubuntu-focal-20241011	
 1.18.2-erlang-27.3-ubuntu-focal-20250404	
 1.18.2-erlang-27.3-ubuntu-jammy-20250126	
@@ -242209,7 +242209,7 @@
 1.18.3-erlang-27.3-ubuntu-jammy-20260109	
 1.18.3-erlang-27.3-ubuntu-jammy-20260217	
 1.18.3-erlang-27.3-ubuntu-jammy-20260410	
-1.18.3-erlang-27.3-ubuntu-jammy-20260509	amd64
+1.18.3-erlang-27.3-ubuntu-jammy-20260509	amd64,arm64
 1.18.3-erlang-27.3-ubuntu-noble-20250127	amd64,arm64
 1.18.3-erlang-27.3-ubuntu-noble-20251001	
 1.18.3-erlang-27.3-ubuntu-noble-20251013	
@@ -242732,7 +242732,7 @@
 1.18.3-erlang-27.3.4-debian-trixie-20260223	
 1.18.3-erlang-27.3.4-debian-trixie-20260223-slim	amd64
 1.18.3-erlang-27.3.4-debian-trixie-20260316	
-1.18.3-erlang-27.3.4-debian-trixie-20260316-slim	amd64
+1.18.3-erlang-27.3.4-debian-trixie-20260316-slim	arm64
 1.18.3-erlang-27.3.4-debian-trixie-20260406	
 1.18.3-erlang-27.3.4-debian-trixie-20260406-slim	
 1.18.3-erlang-27.3.4-debian-trixie-20260421	
@@ -247764,7 +247764,7 @@
 1.18.4-erlang-28.3-debian-bookworm-20260505-slim	
 1.18.4-erlang-28.3-debian-bookworm-20260518	
 1.18.4-erlang-28.3-debian-bookworm-20260518-slim	
-1.18.4-erlang-28.3-debian-bookworm-20260610	
+1.18.4-erlang-28.3-debian-bookworm-20260610	arm64
 1.18.4-erlang-28.3-debian-bookworm-20260610-slim	amd64,arm64
 1.18.4-erlang-28.3-debian-bullseye-20251208	
 1.18.4-erlang-28.3-debian-bullseye-20251208-slim	
@@ -248111,7 +248111,7 @@
 1.18.4-erlang-28.4.1-debian-bookworm-20260505-slim	
 1.18.4-erlang-28.4.1-debian-bookworm-20260518	
 1.18.4-erlang-28.4.1-debian-bookworm-20260518-slim	
-1.18.4-erlang-28.4.1-debian-bookworm-20260610	
+1.18.4-erlang-28.4.1-debian-bookworm-20260610	amd64
 1.18.4-erlang-28.4.1-debian-bookworm-20260610-slim	amd64
 1.18.4-erlang-28.4.1-debian-bullseye-20260223	
 1.18.4-erlang-28.4.1-debian-bullseye-20260223-slim	
@@ -248193,7 +248193,7 @@
 1.18.4-erlang-28.4.2-ubuntu-focal-20250404	
 1.18.4-erlang-28.4.2-ubuntu-jammy-20260217	
 1.18.4-erlang-28.4.2-ubuntu-jammy-20260410	
-1.18.4-erlang-28.4.2-ubuntu-jammy-20260509	amd64
+1.18.4-erlang-28.4.2-ubuntu-jammy-20260509	
 1.18.4-erlang-28.4.2-ubuntu-noble-20260324	
 1.18.4-erlang-28.4.2-ubuntu-noble-20260410	
 1.18.4-erlang-28.4.2-ubuntu-noble-20260509.1	
@@ -248269,7 +248269,7 @@
 1.18.4-erlang-28.5-debian-trixie-20260610	
 1.18.4-erlang-28.5-debian-trixie-20260610-slim	amd64,arm64
 1.18.4-erlang-28.5-ubuntu-jammy-20260410	
-1.18.4-erlang-28.5-ubuntu-jammy-20260509	amd64
+1.18.4-erlang-28.5-ubuntu-jammy-20260509	amd64,arm64
 1.18.4-erlang-28.5-ubuntu-noble-20260410	amd64
 1.18.4-erlang-28.5-ubuntu-noble-20260509.1	
 1.18.4-erlang-28.5-ubuntu-resolute-20260413	
@@ -248575,7 +248575,7 @@
 1.18.5-erlang-26.2.5.21-debian-bookworm-20260824-slim	
 1.18.5-erlang-26.2.5.21-debian-bookworm-20260918	
 1.18.5-erlang-26.2.5.21-debian-bookworm-20260918-slim	
-1.18.5-erlang-26.2.5.21-debian-bookworm-20261005	amd64,arm64
+1.18.5-erlang-26.2.5.21-debian-bookworm-20261005	
 1.18.5-erlang-26.2.5.21-debian-bookworm-20261005-slim	amd64,arm64
 1.18.5-erlang-26.2.5.21-debian-bookworm-20261020	
 1.18.5-erlang-26.2.5.21-debian-bookworm-20261020-slim	
@@ -248722,7 +248722,7 @@
 1.18.5-erlang-27.2.4-debian-bookworm-20260824-slim	amd64
 1.18.5-erlang-27.2.4-debian-bookworm-20260918	
 1.18.5-erlang-27.2.4-debian-bookworm-20260918-slim	
-1.18.5-erlang-27.2.4-debian-bookworm-20261005	amd64,arm64
+1.18.5-erlang-27.2.4-debian-bookworm-20261005	
 1.18.5-erlang-27.2.4-debian-bookworm-20261005-slim	amd64
 1.18.5-erlang-27.2.4-debian-bookworm-20261020	
 1.18.5-erlang-27.2.4-debian-bookworm-20261020-slim	amd64
@@ -248756,7 +248756,7 @@
 1.18.5-erlang-27.2.4-ubuntu-resolute-20261006	
 1.18.5-erlang-27.2.4-ubuntu-resolute-20261024.1	
 1.18.5-erlang-27.3.4.16-alpine-3.21.7	arm64
-1.18.5-erlang-27.3.4.16-alpine-3.22.5	amd64,arm64
+1.18.5-erlang-27.3.4.16-alpine-3.22.5	arm64
 1.18.5-erlang-27.3.4.16-alpine-3.23.5	
 1.18.5-erlang-27.3.4.16-alpine-3.24.1	amd64
 1.18.5-erlang-27.3.4.16-debian-bookworm-20260824	arm64
@@ -248811,9 +248811,9 @@
 1.18.5-erlang-27.3.4.18-ubuntu-resolute-20260912	amd64,arm64
 1.18.5-erlang-27.3.4.18-ubuntu-resolute-20260927	
 1.18.5-erlang-27.3.4.19-alpine-3.21.8	amd64
-1.18.5-erlang-27.3.4.19-alpine-3.21.9	amd64,arm64
+1.18.5-erlang-27.3.4.19-alpine-3.21.9	amd64
 1.18.5-erlang-27.3.4.19-alpine-3.22.6	amd64
-1.18.5-erlang-27.3.4.19-alpine-3.22.7	amd64,arm64
+1.18.5-erlang-27.3.4.19-alpine-3.22.7	amd64
 1.18.5-erlang-27.3.4.19-alpine-3.23.6	amd64,arm64
 1.18.5-erlang-27.3.4.19-alpine-3.23.7	amd64
 1.18.5-erlang-27.3.4.19-alpine-3.24.2	amd64,arm64
@@ -248828,7 +248828,7 @@
 1.18.5-erlang-27.3.4.19-debian-trixie-20261005-slim	amd64,arm64
 1.18.5-erlang-27.3.4.19-debian-trixie-20261020	
 1.18.5-erlang-27.3.4.19-debian-trixie-20261020-slim	amd64,arm64
-1.18.5-erlang-27.3.4.19-debian-trixie-20261027	amd64,arm64
+1.18.5-erlang-27.3.4.19-debian-trixie-20261027	
 1.18.5-erlang-27.3.4.19-debian-trixie-20261027-slim	amd64,arm64
 1.18.5-erlang-27.3.4.19-ubuntu-jammy-20260810	amd64,arm64
 1.18.5-erlang-27.3.4.19-ubuntu-jammy-20260930	amd64
@@ -248839,10 +248839,10 @@
 1.18.5-erlang-27.3.4.19-ubuntu-resolute-20260927	amd64,arm64
 1.18.5-erlang-27.3.4.19-ubuntu-resolute-20261006	
 1.18.5-erlang-27.3.4.19-ubuntu-resolute-20261024.1	
-1.18.6-erlang-25.0.4-alpine-3.21.9	amd64,arm64
+1.18.6-erlang-25.0.4-alpine-3.21.9	amd64
 1.18.6-erlang-25.0.4-alpine-3.22.7	amd64,arm64
 1.18.6-erlang-25.0.4-alpine-3.22.8	amd64,arm64
-1.18.6-erlang-25.0.4-debian-bookworm-20261027	amd64,arm64
+1.18.6-erlang-25.0.4-debian-bookworm-20261027	amd64
 1.18.6-erlang-25.0.4-debian-bookworm-20261027-slim	amd64,arm64
 1.18.6-erlang-25.0.4-debian-bookworm-20261104	amd64,arm64
 1.18.6-erlang-25.0.4-debian-bookworm-20261104-slim	amd64,arm64
@@ -248863,12 +248863,12 @@
 1.18.6-erlang-25.1.2.1-alpine-3.22.7	amd64,arm64
 1.18.6-erlang-25.1.2.1-alpine-3.22.8	amd64,arm64
 1.18.6-erlang-25.1.2.1-debian-bookworm-20261027	amd64,arm64
-1.18.6-erlang-25.1.2.1-debian-bookworm-20261027-slim	amd64,arm64
+1.18.6-erlang-25.1.2.1-debian-bookworm-20261027-slim	amd64
 1.18.6-erlang-25.1.2.1-debian-bookworm-20261104	amd64,arm64
 1.18.6-erlang-25.1.2.1-debian-bookworm-20261104-slim	amd64,arm64
 1.18.6-erlang-25.1.2.1-debian-bookworm-20261123	amd64,arm64
 1.18.6-erlang-25.1.2.1-debian-bookworm-20261123-slim	amd64,arm64
-1.18.6-erlang-25.1.2.1-debian-trixie-20261027	amd64,arm64
+1.18.6-erlang-25.1.2.1-debian-trixie-20261027	amd64
 1.18.6-erlang-25.1.2.1-debian-trixie-20261027-slim	amd64,arm64
 1.18.6-erlang-25.1.2.1-debian-trixie-20261104	amd64,arm64
 1.18.6-erlang-25.1.2.1-debian-trixie-20261104-slim	amd64,arm64
@@ -248876,19 +248876,19 @@
 1.18.6-erlang-25.1.2.1-debian-trixie-20261123-slim	amd64,arm64
 1.18.6-erlang-25.1.2.1-ubuntu-jammy-20261020	amd64,arm64
 1.18.6-erlang-25.1.2.1-ubuntu-jammy-20261110	amd64,arm64
-1.18.6-erlang-25.1.2.1-ubuntu-noble-20261024.1	amd64,arm64
+1.18.6-erlang-25.1.2.1-ubuntu-noble-20261024.1	amd64
 1.18.6-erlang-25.1.2.1-ubuntu-noble-20261110	amd64,arm64
 1.18.6-erlang-25.1.2.1-ubuntu-noble-20261110.1	amd64,arm64
-1.18.6-erlang-25.2.3-alpine-3.21.9	amd64,arm64
+1.18.6-erlang-25.2.3-alpine-3.21.9	amd64
 1.18.6-erlang-25.2.3-alpine-3.22.7	amd64,arm64
 1.18.6-erlang-25.2.3-alpine-3.22.8	amd64,arm64
-1.18.6-erlang-25.2.3-debian-bookworm-20261027	amd64,arm64
-1.18.6-erlang-25.2.3-debian-bookworm-20261027-slim	amd64,arm64
+1.18.6-erlang-25.2.3-debian-bookworm-20261027	amd64
+1.18.6-erlang-25.2.3-debian-bookworm-20261027-slim	amd64
 1.18.6-erlang-25.2.3-debian-bookworm-20261104	amd64,arm64
 1.18.6-erlang-25.2.3-debian-bookworm-20261104-slim	amd64,arm64
 1.18.6-erlang-25.2.3-debian-bookworm-20261123	amd64,arm64
 1.18.6-erlang-25.2.3-debian-bookworm-20261123-slim	amd64,arm64
-1.18.6-erlang-25.2.3-debian-trixie-20261027	amd64,arm64
+1.18.6-erlang-25.2.3-debian-trixie-20261027	amd64
 1.18.6-erlang-25.2.3-debian-trixie-20261027-slim	amd64,arm64
 1.18.6-erlang-25.2.3-debian-trixie-20261104	amd64,arm64
 1.18.6-erlang-25.2.3-debian-trixie-20261104-slim	amd64,arm64
@@ -248896,19 +248896,19 @@
 1.18.6-erlang-25.2.3-debian-trixie-20261123-slim	amd64,arm64
 1.18.6-erlang-25.2.3-ubuntu-jammy-20261020	amd64,arm64
 1.18.6-erlang-25.2.3-ubuntu-jammy-20261110	amd64,arm64
-1.18.6-erlang-25.2.3-ubuntu-noble-20261024.1	amd64,arm64
+1.18.6-erlang-25.2.3-ubuntu-noble-20261024.1	amd64
 1.18.6-erlang-25.2.3-ubuntu-noble-20261110	amd64,arm64
 1.18.6-erlang-25.2.3-ubuntu-noble-20261110.1	amd64,arm64
-1.18.6-erlang-25.3.2.21-alpine-3.21.9	amd64,arm64
-1.18.6-erlang-25.3.2.21-alpine-3.22.7	amd64,arm64
+1.18.6-erlang-25.3.2.21-alpine-3.21.9	amd64
+1.18.6-erlang-25.3.2.21-alpine-3.22.7	amd64
 1.18.6-erlang-25.3.2.21-alpine-3.22.8	amd64,arm64
-1.18.6-erlang-25.3.2.21-debian-bookworm-20261027	amd64,arm64
+1.18.6-erlang-25.3.2.21-debian-bookworm-20261027	amd64
 1.18.6-erlang-25.3.2.21-debian-bookworm-20261027-slim	amd64,arm64
 1.18.6-erlang-25.3.2.21-debian-bookworm-20261104	amd64,arm64
 1.18.6-erlang-25.3.2.21-debian-bookworm-20261104-slim	amd64,arm64
 1.18.6-erlang-25.3.2.21-debian-bookworm-20261123	amd64,arm64
 1.18.6-erlang-25.3.2.21-debian-bookworm-20261123-slim	amd64,arm64
-1.18.6-erlang-25.3.2.21-debian-trixie-20261027	amd64,arm64
+1.18.6-erlang-25.3.2.21-debian-trixie-20261027	amd64
 1.18.6-erlang-25.3.2.21-debian-trixie-20261027-slim	amd64,arm64
 1.18.6-erlang-25.3.2.21-debian-trixie-20261104	amd64,arm64
 1.18.6-erlang-25.3.2.21-debian-trixie-20261104-slim	amd64,arm64
@@ -248926,14 +248926,14 @@
 1.18.6-erlang-26.0.2-alpine-3.23.8	amd64,arm64
 1.18.6-erlang-26.0.2-alpine-3.24.3	amd64,arm64
 1.18.6-erlang-26.0.2-alpine-3.24.4	amd64,arm64
-1.18.6-erlang-26.0.2-debian-bookworm-20261027	amd64,arm64
+1.18.6-erlang-26.0.2-debian-bookworm-20261027	amd64
 1.18.6-erlang-26.0.2-debian-bookworm-20261027-slim	amd64,arm64
 1.18.6-erlang-26.0.2-debian-bookworm-20261104	amd64,arm64
 1.18.6-erlang-26.0.2-debian-bookworm-20261104-slim	amd64,arm64
 1.18.6-erlang-26.0.2-debian-bookworm-20261123	amd64,arm64
 1.18.6-erlang-26.0.2-debian-bookworm-20261123-slim	amd64,arm64
-1.18.6-erlang-26.0.2-debian-trixie-20261027	amd64,arm64
-1.18.6-erlang-26.0.2-debian-trixie-20261027-slim	amd64,arm64
+1.18.6-erlang-26.0.2-debian-trixie-20261027	amd64
+1.18.6-erlang-26.0.2-debian-trixie-20261027-slim	amd64
 1.18.6-erlang-26.0.2-debian-trixie-20261104	amd64,arm64
 1.18.6-erlang-26.0.2-debian-trixie-20261104-slim	amd64,arm64
 1.18.6-erlang-26.0.2-debian-trixie-20261123	amd64,arm64
@@ -248953,7 +248953,7 @@
 1.18.6-erlang-26.1.2-alpine-3.24.3	amd64,arm64
 1.18.6-erlang-26.1.2-alpine-3.24.4	amd64,arm64
 1.18.6-erlang-26.1.2-debian-bookworm-20261027	amd64,arm64
-1.18.6-erlang-26.1.2-debian-bookworm-20261027-slim	amd64,arm64
+1.18.6-erlang-26.1.2-debian-bookworm-20261027-slim	amd64
 1.18.6-erlang-26.1.2-debian-bookworm-20261104	amd64,arm64
 1.18.6-erlang-26.1.2-debian-bookworm-20261104-slim	amd64,arm64
 1.18.6-erlang-26.1.2-debian-bookworm-20261123	amd64,arm64
@@ -248984,7 +248984,7 @@
 1.18.6-erlang-26.2.5.21-debian-bookworm-20261104-slim	amd64,arm64
 1.18.6-erlang-26.2.5.21-debian-bookworm-20261123	amd64,arm64
 1.18.6-erlang-26.2.5.21-debian-bookworm-20261123-slim	amd64,arm64
-1.18.6-erlang-26.2.5.21-debian-trixie-20261027	amd64,arm64
+1.18.6-erlang-26.2.5.21-debian-trixie-20261027	amd64
 1.18.6-erlang-26.2.5.21-debian-trixie-20261027-slim	amd64,arm64
 1.18.6-erlang-26.2.5.21-debian-trixie-20261104	amd64,arm64
 1.18.6-erlang-26.2.5.21-debian-trixie-20261104-slim	amd64,arm64
@@ -248992,7 +248992,7 @@
 1.18.6-erlang-26.2.5.21-debian-trixie-20261123-slim	amd64,arm64
 1.18.6-erlang-26.2.5.21-ubuntu-jammy-20261020	amd64,arm64
 1.18.6-erlang-26.2.5.21-ubuntu-jammy-20261110	amd64,arm64
-1.18.6-erlang-26.2.5.21-ubuntu-noble-20261024.1	amd64,arm64
+1.18.6-erlang-26.2.5.21-ubuntu-noble-20261024.1	amd64
 1.18.6-erlang-26.2.5.21-ubuntu-noble-20261110	amd64,arm64
 1.18.6-erlang-26.2.5.21-ubuntu-noble-20261110.1	amd64,arm64
 1.18.6-erlang-26.2.5.21-ubuntu-resolute-20261024.1	amd64,arm64
@@ -249010,7 +249010,7 @@
 1.18.6-erlang-27.0.1-debian-bookworm-20261104-slim	amd64,arm64
 1.18.6-erlang-27.0.1-debian-bookworm-20261123	amd64,arm64
 1.18.6-erlang-27.0.1-debian-bookworm-20261123-slim	amd64,arm64
-1.18.6-erlang-27.0.1-debian-trixie-20261027	amd64,arm64
+1.18.6-erlang-27.0.1-debian-trixie-20261027	amd64
 1.18.6-erlang-27.0.1-debian-trixie-20261027-slim	amd64,arm64
 1.18.6-erlang-27.0.1-debian-trixie-20261104	amd64,arm64
 1.18.6-erlang-27.0.1-debian-trixie-20261104-slim	amd64,arm64
@@ -249018,10 +249018,10 @@
 1.18.6-erlang-27.0.1-debian-trixie-20261123-slim	amd64,arm64
 1.18.6-erlang-27.0.1-ubuntu-jammy-20261020	amd64,arm64
 1.18.6-erlang-27.0.1-ubuntu-jammy-20261110	amd64,arm64
-1.18.6-erlang-27.0.1-ubuntu-noble-20261024.1	amd64,arm64
+1.18.6-erlang-27.0.1-ubuntu-noble-20261024.1	amd64
 1.18.6-erlang-27.0.1-ubuntu-noble-20261110	amd64,arm64
 1.18.6-erlang-27.0.1-ubuntu-noble-20261110.1	amd64,arm64
-1.18.6-erlang-27.0.1-ubuntu-resolute-20261024.1	amd64,arm64
+1.18.6-erlang-27.0.1-ubuntu-resolute-20261024.1	amd64
 1.18.6-erlang-27.0.1-ubuntu-resolute-20261105.1	amd64,arm64
 1.18.6-erlang-27.1.3-alpine-3.21.9	amd64,arm64
 1.18.6-erlang-27.1.3-alpine-3.22.7	amd64,arm64
@@ -249031,23 +249031,23 @@
 1.18.6-erlang-27.1.3-alpine-3.24.3	amd64,arm64
 1.18.6-erlang-27.1.3-alpine-3.24.4	amd64,arm64
 1.18.6-erlang-27.1.3-debian-bookworm-20261027	amd64,arm64
-1.18.6-erlang-27.1.3-debian-bookworm-20261027-slim	amd64,arm64
+1.18.6-erlang-27.1.3-debian-bookworm-20261027-slim	amd64
 1.18.6-erlang-27.1.3-debian-bookworm-20261104	amd64,arm64
 1.18.6-erlang-27.1.3-debian-bookworm-20261104-slim	amd64,arm64
 1.18.6-erlang-27.1.3-debian-bookworm-20261123	amd64,arm64
 1.18.6-erlang-27.1.3-debian-bookworm-20261123-slim	amd64,arm64
-1.18.6-erlang-27.1.3-debian-trixie-20261027	amd64,arm64
+1.18.6-erlang-27.1.3-debian-trixie-20261027	amd64
 1.18.6-erlang-27.1.3-debian-trixie-20261027-slim	amd64,arm64
 1.18.6-erlang-27.1.3-debian-trixie-20261104	amd64,arm64
 1.18.6-erlang-27.1.3-debian-trixie-20261104-slim	amd64,arm64
 1.18.6-erlang-27.1.3-debian-trixie-20261123	amd64,arm64
 1.18.6-erlang-27.1.3-debian-trixie-20261123-slim	amd64,arm64
-1.18.6-erlang-27.1.3-ubuntu-jammy-20261020	amd64,arm64
+1.18.6-erlang-27.1.3-ubuntu-jammy-20261020	amd64
 1.18.6-erlang-27.1.3-ubuntu-jammy-20261110	amd64,arm64
-1.18.6-erlang-27.1.3-ubuntu-noble-20261024.1	amd64,arm64
+1.18.6-erlang-27.1.3-ubuntu-noble-20261024.1	amd64
 1.18.6-erlang-27.1.3-ubuntu-noble-20261110	amd64,arm64
 1.18.6-erlang-27.1.3-ubuntu-noble-20261110.1	amd64,arm64
-1.18.6-erlang-27.1.3-ubuntu-resolute-20261024.1	amd64,arm64
+1.18.6-erlang-27.1.3-ubuntu-resolute-20261024.1	amd64
 1.18.6-erlang-27.1.3-ubuntu-resolute-20261105.1	amd64,arm64
 1.18.6-erlang-27.2.4-alpine-3.21.9	amd64,arm64
 1.18.6-erlang-27.2.4-alpine-3.22.7	amd64,arm64
@@ -249062,7 +249062,7 @@
 1.18.6-erlang-27.2.4-debian-bookworm-20261104-slim	amd64,arm64
 1.18.6-erlang-27.2.4-debian-bookworm-20261123	amd64,arm64
 1.18.6-erlang-27.2.4-debian-bookworm-20261123-slim	amd64,arm64
-1.18.6-erlang-27.2.4-debian-trixie-20261027	amd64,arm64
+1.18.6-erlang-27.2.4-debian-trixie-20261027	amd64
 1.18.6-erlang-27.2.4-debian-trixie-20261027-slim	amd64,arm64
 1.18.6-erlang-27.2.4-debian-trixie-20261104	amd64,arm64
 1.18.6-erlang-27.2.4-debian-trixie-20261104-slim	amd64,arm64
@@ -249073,7 +249073,7 @@
 1.18.6-erlang-27.2.4-ubuntu-noble-20261024.1	amd64,arm64
 1.18.6-erlang-27.2.4-ubuntu-noble-20261110	amd64,arm64
 1.18.6-erlang-27.2.4-ubuntu-noble-20261110.1	amd64,arm64
-1.18.6-erlang-27.2.4-ubuntu-resolute-20261024.1	amd64,arm64
+1.18.6-erlang-27.2.4-ubuntu-resolute-20261024.1	amd64
 1.18.6-erlang-27.2.4-ubuntu-resolute-20261105.1	amd64,arm64
 1.18.6-erlang-27.3.4.19-alpine-3.21.9	amd64,arm64
 1.18.6-erlang-27.3.4.19-alpine-3.22.7	amd64,arm64
@@ -249099,7 +249099,7 @@
 1.18.6-erlang-27.3.4.19-ubuntu-noble-20261024.1	amd64,arm64
 1.18.6-erlang-27.3.4.19-ubuntu-noble-20261110	amd64,arm64
 1.18.6-erlang-27.3.4.19-ubuntu-noble-20261110.1	amd64,arm64
-1.18.6-erlang-27.3.4.19-ubuntu-resolute-20261024.1	amd64,arm64
+1.18.6-erlang-27.3.4.19-ubuntu-resolute-20261024.1	amd64
 1.18.6-erlang-27.3.4.19-ubuntu-resolute-20261105.1	amd64,arm64
 1.18.6-erlang-27.3.4.20-alpine-3.21.9	amd64,arm64
 1.18.6-erlang-27.3.4.20-alpine-3.22.8	amd64,arm64
@@ -268405,8 +268405,8 @@
 1.19.1-erlang-28.4.2-debian-trixie-20260505-slim	
 1.19.1-erlang-28.4.2-debian-trixie-20260518	
 1.19.1-erlang-28.4.2-debian-trixie-20260518-slim	
-1.19.1-erlang-28.4.2-debian-trixie-20260610	amd64
-1.19.1-erlang-28.4.2-debian-trixie-20260610-slim	amd64
+1.19.1-erlang-28.4.2-debian-trixie-20260610	
+1.19.1-erlang-28.4.2-debian-trixie-20260610-slim	
 1.19.1-erlang-28.4.2-ubuntu-focal-20250404	
 1.19.1-erlang-28.4.2-ubuntu-jammy-20260217	
 1.19.1-erlang-28.4.2-ubuntu-jammy-20260410	
@@ -268462,7 +268462,7 @@
 1.19.1-erlang-28.5-alpine-3.22.4	
 1.19.1-erlang-28.5-alpine-3.23.4	
 1.19.1-erlang-28.5-debian-bookworm-20260421	
-1.19.1-erlang-28.5-debian-bookworm-20260421-slim	
+1.19.1-erlang-28.5-debian-bookworm-20260421-slim	amd64,arm64
 1.19.1-erlang-28.5-debian-bookworm-20260505	
 1.19.1-erlang-28.5-debian-bookworm-20260505-slim	
 1.19.1-erlang-28.5-debian-bookworm-20260518	
@@ -276026,7 +276026,7 @@
 1.19.3-erlang-28.5-debian-trixie-20260610-slim	
 1.19.3-erlang-28.5-ubuntu-jammy-20260410	
 1.19.3-erlang-28.5-ubuntu-jammy-20260509	
-1.19.3-erlang-28.5-ubuntu-noble-20260410	amd64
+1.19.3-erlang-28.5-ubuntu-noble-20260410	
 1.19.3-erlang-28.5-ubuntu-noble-20260509.1	
 1.19.3-erlang-28.5-ubuntu-resolute-20260413	
 1.19.3-erlang-28.5-ubuntu-resolute-20260421	
@@ -284052,7 +284052,7 @@
 1.19.5-erlang-28.4-debian-trixie-20260223	amd64
 1.19.5-erlang-28.4-debian-trixie-20260223-slim	amd64,arm64
 1.19.5-erlang-28.4-debian-trixie-20260316	amd64
-1.19.5-erlang-28.4-debian-trixie-20260316-slim	amd64,arm64
+1.19.5-erlang-28.4-debian-trixie-20260316-slim	amd64
 1.19.5-erlang-28.4-debian-trixie-20260406	amd64
 1.19.5-erlang-28.4-debian-trixie-20260406-slim	amd64,arm64
 1.19.5-erlang-28.4-debian-trixie-20260421	
@@ -284069,7 +284069,7 @@
 1.19.5-erlang-28.4-ubuntu-jammy-20260410	
 1.19.5-erlang-28.4-ubuntu-jammy-20260509	arm64
 1.19.5-erlang-28.4-ubuntu-noble-20260210.1	amd64
-1.19.5-erlang-28.4-ubuntu-noble-20260217	amd64,arm64
+1.19.5-erlang-28.4-ubuntu-noble-20260217	amd64
 1.19.5-erlang-28.4-ubuntu-noble-20260324	
 1.19.5-erlang-28.4-ubuntu-noble-20260410	
 1.19.5-erlang-28.4-ubuntu-noble-20260509.1	amd64,arm64
@@ -284291,7 +284291,7 @@
 1.19.5-erlang-28.5-debian-trixie-20260610	amd64,arm64
 1.19.5-erlang-28.5-debian-trixie-20260610-slim	amd64,arm64
 1.19.5-erlang-28.5-ubuntu-jammy-20260410	amd64,arm64
-1.19.5-erlang-28.5-ubuntu-jammy-20260509	amd64
+1.19.5-erlang-28.5-ubuntu-jammy-20260509	amd64,arm64
 1.19.5-erlang-28.5-ubuntu-noble-20260410	amd64,arm64
 1.19.5-erlang-28.5-ubuntu-noble-20260509.1	amd64,arm64
 1.19.5-erlang-28.5-ubuntu-resolute-20260413	
@@ -284377,7 +284377,7 @@
 1.19.5-erlang-28.5.0.4-debian-trixie-20260713	amd64,arm64
 1.19.5-erlang-28.5.0.4-debian-trixie-20260713-slim	amd64,arm64
 1.19.5-erlang-28.5.0.4-ubuntu-jammy-20260627	arm64
-1.19.5-erlang-28.5.0.4-ubuntu-noble-20260610	amd64,arm64
+1.19.5-erlang-28.5.0.4-ubuntu-noble-20260610	amd64
 1.19.5-erlang-28.5.0.4-ubuntu-noble-20260730.1	amd64
 1.19.5-erlang-28.5.0.4-ubuntu-resolute-20260707	amd64,arm64
 1.19.5-erlang-28.5.0.4-ubuntu-resolute-20260724.1	
@@ -284672,7 +284672,7 @@
 1.19.6-erlang-27.2.4-debian-bookworm-20260918-slim	
 1.19.6-erlang-27.2.4-debian-bookworm-20261005	amd64,arm64
 1.19.6-erlang-27.2.4-debian-bookworm-20261005-slim	
-1.19.6-erlang-27.2.4-debian-bookworm-20261020	amd64,arm64
+1.19.6-erlang-27.2.4-debian-bookworm-20261020	
 1.19.6-erlang-27.2.4-debian-bookworm-20261020-slim	
 1.19.6-erlang-27.2.4-debian-bookworm-20261027	amd64,arm64
 1.19.6-erlang-27.2.4-debian-bookworm-20261027-slim	amd64,arm64
@@ -284761,7 +284761,7 @@
 1.19.6-erlang-27.3.4.19-alpine-3.21.8	amd64,arm64
 1.19.6-erlang-27.3.4.19-alpine-3.21.9	amd64
 1.19.6-erlang-27.3.4.19-alpine-3.22.6	amd64,arm64
-1.19.6-erlang-27.3.4.19-alpine-3.22.7	amd64,arm64
+1.19.6-erlang-27.3.4.19-alpine-3.22.7	amd64
 1.19.6-erlang-27.3.4.19-alpine-3.23.6	
 1.19.6-erlang-27.3.4.19-alpine-3.23.7	amd64,arm64
 1.19.6-erlang-27.3.4.19-alpine-3.24.2	amd64
@@ -284776,7 +284776,7 @@
 1.19.6-erlang-27.3.4.19-debian-trixie-20261005-slim	amd64
 1.19.6-erlang-27.3.4.19-debian-trixie-20261020	amd64,arm64
 1.19.6-erlang-27.3.4.19-debian-trixie-20261020-slim	amd64,arm64
-1.19.6-erlang-27.3.4.19-debian-trixie-20261027	amd64,arm64
+1.19.6-erlang-27.3.4.19-debian-trixie-20261027	
 1.19.6-erlang-27.3.4.19-debian-trixie-20261027-slim	amd64,arm64
 1.19.6-erlang-27.3.4.19-ubuntu-jammy-20260810	amd64,arm64
 1.19.6-erlang-27.3.4.19-ubuntu-jammy-20260930	
@@ -284817,7 +284817,7 @@
 1.19.6-erlang-28.0.4-debian-trixie-20260918-slim	
 1.19.6-erlang-28.0.4-debian-trixie-20261005	
 1.19.6-erlang-28.0.4-debian-trixie-20261005-slim	
-1.19.6-erlang-28.0.4-debian-trixie-20261020	amd64
+1.19.6-erlang-28.0.4-debian-trixie-20261020	
 1.19.6-erlang-28.0.4-debian-trixie-20261020-slim	
 1.19.6-erlang-28.0.4-debian-trixie-20261027	amd64,arm64
 1.19.6-erlang-28.0.4-debian-trixie-20261027-slim	amd64,arm64
@@ -284852,7 +284852,7 @@
 1.19.6-erlang-28.1.1-debian-bookworm-20260824-slim	amd64
 1.19.6-erlang-28.1.1-debian-bookworm-20260918	
 1.19.6-erlang-28.1.1-debian-bookworm-20260918-slim	
-1.19.6-erlang-28.1.1-debian-bookworm-20261005	amd64,arm64
+1.19.6-erlang-28.1.1-debian-bookworm-20261005	
 1.19.6-erlang-28.1.1-debian-bookworm-20261005-slim	
 1.19.6-erlang-28.1.1-debian-bookworm-20261020	
 1.19.6-erlang-28.1.1-debian-bookworm-20261020-slim	
@@ -284950,7 +284950,7 @@
 1.19.6-erlang-28.3.3-debian-bookworm-20260824-slim	
 1.19.6-erlang-28.3.3-debian-bookworm-20260918	
 1.19.6-erlang-28.3.3-debian-bookworm-20260918-slim	arm64
-1.19.6-erlang-28.3.3-debian-bookworm-20261005	amd64,arm64
+1.19.6-erlang-28.3.3-debian-bookworm-20261005	
 1.19.6-erlang-28.3.3-debian-bookworm-20261005-slim	amd64
 1.19.6-erlang-28.3.3-debian-bookworm-20261020	
 1.19.6-erlang-28.3.3-debian-bookworm-20261020-slim	amd64
@@ -284962,7 +284962,7 @@
 1.19.6-erlang-28.3.3-debian-trixie-20260824-slim	
 1.19.6-erlang-28.3.3-debian-trixie-20260918	
 1.19.6-erlang-28.3.3-debian-trixie-20260918-slim	
-1.19.6-erlang-28.3.3-debian-trixie-20261005	amd64,arm64
+1.19.6-erlang-28.3.3-debian-trixie-20261005	
 1.19.6-erlang-28.3.3-debian-trixie-20261005-slim	amd64,arm64
 1.19.6-erlang-28.3.3-debian-trixie-20261020	
 1.19.6-erlang-28.3.3-debian-trixie-20261020-slim	amd64
@@ -284974,7 +284974,7 @@
 1.19.6-erlang-28.3.3-ubuntu-noble-20260810	amd64
 1.19.6-erlang-28.3.3-ubuntu-noble-20260905	
 1.19.6-erlang-28.3.3-ubuntu-noble-20260911	amd64
-1.19.6-erlang-28.3.3-ubuntu-noble-20260917	amd64,arm64
+1.19.6-erlang-28.3.3-ubuntu-noble-20260917	amd64
 1.19.6-erlang-28.3.3-ubuntu-noble-20260930.1	amd64
 1.19.6-erlang-28.3.3-ubuntu-noble-20261024.1	
 1.19.6-erlang-28.3.3-ubuntu-resolute-20260811.1	
@@ -285089,23 +285089,23 @@
 1.19.6-erlang-28.5.0.7-ubuntu-resolute-20260927	
 1.19.6-erlang-28.5.0.8-alpine-3.21.8	amd64
 1.19.6-erlang-28.5.0.8-alpine-3.21.9	amd64
-1.19.6-erlang-28.5.0.8-alpine-3.22.6	amd64,arm64
+1.19.6-erlang-28.5.0.8-alpine-3.22.6	amd64
 1.19.6-erlang-28.5.0.8-alpine-3.22.7	amd64,arm64
 1.19.6-erlang-28.5.0.8-alpine-3.23.6	
 1.19.6-erlang-28.5.0.8-alpine-3.23.7	amd64,arm64
 1.19.6-erlang-28.5.0.8-alpine-3.24.2	amd64,arm64
 1.19.6-erlang-28.5.0.8-alpine-3.24.3	amd64,arm64
-1.19.6-erlang-28.5.0.8-debian-bookworm-20261005	amd64,arm64
+1.19.6-erlang-28.5.0.8-debian-bookworm-20261005	arm64
 1.19.6-erlang-28.5.0.8-debian-bookworm-20261005-slim	amd64,arm64
 1.19.6-erlang-28.5.0.8-debian-bookworm-20261020	amd64,arm64
 1.19.6-erlang-28.5.0.8-debian-bookworm-20261020-slim	amd64,arm64
 1.19.6-erlang-28.5.0.8-debian-bookworm-20261027	amd64,arm64
 1.19.6-erlang-28.5.0.8-debian-bookworm-20261027-slim	amd64,arm64
-1.19.6-erlang-28.5.0.8-debian-trixie-20261005	amd64,arm64
+1.19.6-erlang-28.5.0.8-debian-trixie-20261005	
 1.19.6-erlang-28.5.0.8-debian-trixie-20261005-slim	amd64,arm64
 1.19.6-erlang-28.5.0.8-debian-trixie-20261020	amd64,arm64
 1.19.6-erlang-28.5.0.8-debian-trixie-20261020-slim	amd64,arm64
-1.19.6-erlang-28.5.0.8-debian-trixie-20261027	amd64,arm64
+1.19.6-erlang-28.5.0.8-debian-trixie-20261027	amd64
 1.19.6-erlang-28.5.0.8-debian-trixie-20261027-slim	amd64,arm64
 1.19.6-erlang-28.5.0.8-ubuntu-jammy-20260810	amd64,arm64
 1.19.6-erlang-28.5.0.8-ubuntu-jammy-20260930	amd64,arm64
@@ -285129,7 +285129,7 @@
 1.19.7-erlang-26.0.2-debian-bookworm-20261104-slim	amd64,arm64
 1.19.7-erlang-26.0.2-debian-bookworm-20261123	amd64,arm64
 1.19.7-erlang-26.0.2-debian-bookworm-20261123-slim	amd64,arm64
-1.19.7-erlang-26.0.2-debian-trixie-20261027	amd64,arm64
+1.19.7-erlang-26.0.2-debian-trixie-20261027	amd64
 1.19.7-erlang-26.0.2-debian-trixie-20261027-slim	amd64,arm64
 1.19.7-erlang-26.0.2-debian-trixie-20261104	amd64,arm64
 1.19.7-erlang-26.0.2-debian-trixie-20261104-slim	amd64,arm64
@@ -285155,7 +285155,7 @@
 1.19.7-erlang-26.1.2-debian-bookworm-20261104-slim	amd64,arm64
 1.19.7-erlang-26.1.2-debian-bookworm-20261123	amd64,arm64
 1.19.7-erlang-26.1.2-debian-bookworm-20261123-slim	amd64,arm64
-1.19.7-erlang-26.1.2-debian-trixie-20261027	amd64,arm64
+1.19.7-erlang-26.1.2-debian-trixie-20261027	amd64
 1.19.7-erlang-26.1.2-debian-trixie-20261027-slim	amd64,arm64
 1.19.7-erlang-26.1.2-debian-trixie-20261104	amd64,arm64
 1.19.7-erlang-26.1.2-debian-trixie-20261104-slim	amd64,arm64
@@ -285166,7 +285166,7 @@
 1.19.7-erlang-26.1.2-ubuntu-noble-20261024.1	amd64,arm64
 1.19.7-erlang-26.1.2-ubuntu-noble-20261110	amd64,arm64
 1.19.7-erlang-26.1.2-ubuntu-noble-20261110.1	amd64,arm64
-1.19.7-erlang-26.1.2-ubuntu-resolute-20261024.1	amd64,arm64
+1.19.7-erlang-26.1.2-ubuntu-resolute-20261024.1	amd64
 1.19.7-erlang-26.1.2-ubuntu-resolute-20261105.1	amd64,arm64
 1.19.7-erlang-26.2.5.21-alpine-3.21.9	amd64,arm64
 1.19.7-erlang-26.2.5.21-alpine-3.22.7	amd64,arm64
@@ -285175,7 +285175,7 @@
 1.19.7-erlang-26.2.5.21-alpine-3.23.8	amd64,arm64
 1.19.7-erlang-26.2.5.21-alpine-3.24.3	amd64,arm64
 1.19.7-erlang-26.2.5.21-alpine-3.24.4	amd64,arm64
-1.19.7-erlang-26.2.5.21-debian-bookworm-20261027	amd64,arm64
+1.19.7-erlang-26.2.5.21-debian-bookworm-20261027	amd64
 1.19.7-erlang-26.2.5.21-debian-bookworm-20261027-slim	amd64,arm64
 1.19.7-erlang-26.2.5.21-debian-bookworm-20261104	amd64,arm64
 1.19.7-erlang-26.2.5.21-debian-bookworm-20261104-slim	amd64,arm64
@@ -285207,15 +285207,15 @@
 1.19.7-erlang-27.0.1-debian-bookworm-20261104-slim	amd64,arm64
 1.19.7-erlang-27.0.1-debian-bookworm-20261123	amd64,arm64
 1.19.7-erlang-27.0.1-debian-bookworm-20261123-slim	amd64,arm64
-1.19.7-erlang-27.0.1-debian-trixie-20261027	amd64,arm64
-1.19.7-erlang-27.0.1-debian-trixie-20261027-slim	amd64,arm64
+1.19.7-erlang-27.0.1-debian-trixie-20261027	amd64
+1.19.7-erlang-27.0.1-debian-trixie-20261027-slim	amd64
 1.19.7-erlang-27.0.1-debian-trixie-20261104	amd64,arm64
 1.19.7-erlang-27.0.1-debian-trixie-20261104-slim	amd64,arm64
 1.19.7-erlang-27.0.1-debian-trixie-20261123	amd64,arm64
 1.19.7-erlang-27.0.1-debian-trixie-20261123-slim	amd64,arm64
 1.19.7-erlang-27.0.1-ubuntu-jammy-20261020	amd64,arm64
 1.19.7-erlang-27.0.1-ubuntu-jammy-20261110	amd64,arm64
-1.19.7-erlang-27.0.1-ubuntu-noble-20261024.1	amd64,arm64
+1.19.7-erlang-27.0.1-ubuntu-noble-20261024.1	amd64
 1.19.7-erlang-27.0.1-ubuntu-noble-20261110	amd64,arm64
 1.19.7-erlang-27.0.1-ubuntu-noble-20261110.1	amd64,arm64
 1.19.7-erlang-27.0.1-ubuntu-resolute-20261024.1	amd64,arm64
@@ -285228,7 +285228,7 @@
 1.19.7-erlang-27.1.3-alpine-3.24.3	amd64,arm64
 1.19.7-erlang-27.1.3-alpine-3.24.4	amd64,arm64
 1.19.7-erlang-27.1.3-debian-bookworm-20261027	amd64,arm64
-1.19.7-erlang-27.1.3-debian-bookworm-20261027-slim	amd64,arm64
+1.19.7-erlang-27.1.3-debian-bookworm-20261027-slim	amd64
 1.19.7-erlang-27.1.3-debian-bookworm-20261104	amd64,arm64
 1.19.7-erlang-27.1.3-debian-bookworm-20261104-slim	amd64,arm64
 1.19.7-erlang-27.1.3-debian-bookworm-20261123	amd64,arm64
@@ -285239,12 +285239,12 @@
 1.19.7-erlang-27.1.3-debian-trixie-20261104-slim	amd64,arm64
 1.19.7-erlang-27.1.3-debian-trixie-20261123	amd64,arm64
 1.19.7-erlang-27.1.3-debian-trixie-20261123-slim	amd64,arm64
-1.19.7-erlang-27.1.3-ubuntu-jammy-20261020	amd64,arm64
+1.19.7-erlang-27.1.3-ubuntu-jammy-20261020	amd64
 1.19.7-erlang-27.1.3-ubuntu-jammy-20261110	amd64,arm64
-1.19.7-erlang-27.1.3-ubuntu-noble-20261024.1	amd64,arm64
+1.19.7-erlang-27.1.3-ubuntu-noble-20261024.1	amd64
 1.19.7-erlang-27.1.3-ubuntu-noble-20261110	amd64,arm64
 1.19.7-erlang-27.1.3-ubuntu-noble-20261110.1	amd64,arm64
-1.19.7-erlang-27.1.3-ubuntu-resolute-20261024.1	amd64,arm64
+1.19.7-erlang-27.1.3-ubuntu-resolute-20261024.1	amd64
 1.19.7-erlang-27.1.3-ubuntu-resolute-20261105.1	amd64,arm64
 1.19.7-erlang-27.2.4-alpine-3.21.9	amd64,arm64
 1.19.7-erlang-27.2.4-alpine-3.22.7	amd64,arm64
@@ -285259,18 +285259,18 @@
 1.19.7-erlang-27.2.4-debian-bookworm-20261104-slim	amd64,arm64
 1.19.7-erlang-27.2.4-debian-bookworm-20261123	amd64,arm64
 1.19.7-erlang-27.2.4-debian-bookworm-20261123-slim	amd64,arm64
-1.19.7-erlang-27.2.4-debian-trixie-20261027	amd64,arm64
+1.19.7-erlang-27.2.4-debian-trixie-20261027	amd64
 1.19.7-erlang-27.2.4-debian-trixie-20261027-slim	amd64,arm64
 1.19.7-erlang-27.2.4-debian-trixie-20261104	amd64,arm64
 1.19.7-erlang-27.2.4-debian-trixie-20261104-slim	amd64,arm64
 1.19.7-erlang-27.2.4-debian-trixie-20261123	amd64,arm64
 1.19.7-erlang-27.2.4-debian-trixie-20261123-slim	amd64,arm64
-1.19.7-erlang-27.2.4-ubuntu-jammy-20261020	amd64,arm64
+1.19.7-erlang-27.2.4-ubuntu-jammy-20261020	amd64
 1.19.7-erlang-27.2.4-ubuntu-jammy-20261110	amd64,arm64
-1.19.7-erlang-27.2.4-ubuntu-noble-20261024.1	amd64,arm64
+1.19.7-erlang-27.2.4-ubuntu-noble-20261024.1	amd64
 1.19.7-erlang-27.2.4-ubuntu-noble-20261110	amd64,arm64
 1.19.7-erlang-27.2.4-ubuntu-noble-20261110.1	amd64,arm64
-1.19.7-erlang-27.2.4-ubuntu-resolute-20261024.1	amd64,arm64
+1.19.7-erlang-27.2.4-ubuntu-resolute-20261024.1	amd64
 1.19.7-erlang-27.2.4-ubuntu-resolute-20261105.1	amd64,arm64
 1.19.7-erlang-27.3.4.19-alpine-3.21.9	amd64,arm64
 1.19.7-erlang-27.3.4.19-alpine-3.22.7	amd64,arm64
@@ -285286,7 +285286,7 @@
 1.19.7-erlang-27.3.4.19-debian-bookworm-20261123	amd64,arm64
 1.19.7-erlang-27.3.4.19-debian-bookworm-20261123-slim	amd64,arm64
 1.19.7-erlang-27.3.4.19-debian-trixie-20261027	amd64,arm64
-1.19.7-erlang-27.3.4.19-debian-trixie-20261027-slim	amd64,arm64
+1.19.7-erlang-27.3.4.19-debian-trixie-20261027-slim	amd64
 1.19.7-erlang-27.3.4.19-debian-trixie-20261104	amd64,arm64
 1.19.7-erlang-27.3.4.19-debian-trixie-20261104-slim	amd64,arm64
 1.19.7-erlang-27.3.4.19-debian-trixie-20261123	amd64,arm64
@@ -285316,21 +285316,21 @@
 1.19.7-erlang-28.0.4-alpine-3.23.8	amd64,arm64
 1.19.7-erlang-28.0.4-alpine-3.24.3	amd64,arm64
 1.19.7-erlang-28.0.4-alpine-3.24.4	amd64,arm64
-1.19.7-erlang-28.0.4-debian-bookworm-20261027	amd64,arm64
+1.19.7-erlang-28.0.4-debian-bookworm-20261027	amd64
 1.19.7-erlang-28.0.4-debian-bookworm-20261027-slim	amd64,arm64
 1.19.7-erlang-28.0.4-debian-bookworm-20261104	amd64,arm64
 1.19.7-erlang-28.0.4-debian-bookworm-20261104-slim	amd64,arm64
 1.19.7-erlang-28.0.4-debian-bookworm-20261123	amd64,arm64
 1.19.7-erlang-28.0.4-debian-bookworm-20261123-slim	amd64,arm64
-1.19.7-erlang-28.0.4-debian-trixie-20261027	amd64,arm64
+1.19.7-erlang-28.0.4-debian-trixie-20261027	amd64
 1.19.7-erlang-28.0.4-debian-trixie-20261027-slim	amd64,arm64
 1.19.7-erlang-28.0.4-debian-trixie-20261104	amd64,arm64
 1.19.7-erlang-28.0.4-debian-trixie-20261104-slim	amd64,arm64
 1.19.7-erlang-28.0.4-debian-trixie-20261123	amd64,arm64
 1.19.7-erlang-28.0.4-debian-trixie-20261123-slim	amd64,arm64
-1.19.7-erlang-28.0.4-ubuntu-jammy-20261020	amd64,arm64
+1.19.7-erlang-28.0.4-ubuntu-jammy-20261020	amd64
 1.19.7-erlang-28.0.4-ubuntu-jammy-20261110	amd64,arm64
-1.19.7-erlang-28.0.4-ubuntu-noble-20261024.1	amd64,arm64
+1.19.7-erlang-28.0.4-ubuntu-noble-20261024.1	amd64
 1.19.7-erlang-28.0.4-ubuntu-noble-20261110	amd64,arm64
 1.19.7-erlang-28.0.4-ubuntu-noble-20261110.1	amd64,arm64
 1.19.7-erlang-28.0.4-ubuntu-resolute-20261024.1	amd64,arm64
@@ -285349,17 +285349,17 @@
 1.19.7-erlang-28.1.1-debian-bookworm-20261123	amd64,arm64
 1.19.7-erlang-28.1.1-debian-bookworm-20261123-slim	amd64,arm64
 1.19.7-erlang-28.1.1-debian-trixie-20261027	amd64,arm64
-1.19.7-erlang-28.1.1-debian-trixie-20261027-slim	amd64,arm64
+1.19.7-erlang-28.1.1-debian-trixie-20261027-slim	amd64
 1.19.7-erlang-28.1.1-debian-trixie-20261104	amd64,arm64
 1.19.7-erlang-28.1.1-debian-trixie-20261104-slim	amd64,arm64
 1.19.7-erlang-28.1.1-debian-trixie-20261123	amd64,arm64
 1.19.7-erlang-28.1.1-debian-trixie-20261123-slim	amd64,arm64
-1.19.7-erlang-28.1.1-ubuntu-jammy-20261020	amd64,arm64
+1.19.7-erlang-28.1.1-ubuntu-jammy-20261020	amd64
 1.19.7-erlang-28.1.1-ubuntu-jammy-20261110	amd64,arm64
-1.19.7-erlang-28.1.1-ubuntu-noble-20261024.1	amd64,arm64
+1.19.7-erlang-28.1.1-ubuntu-noble-20261024.1	amd64
 1.19.7-erlang-28.1.1-ubuntu-noble-20261110	amd64,arm64
 1.19.7-erlang-28.1.1-ubuntu-noble-20261110.1	amd64,arm64
-1.19.7-erlang-28.1.1-ubuntu-resolute-20261024.1	amd64,arm64
+1.19.7-erlang-28.1.1-ubuntu-resolute-20261024.1	amd64
 1.19.7-erlang-28.1.1-ubuntu-resolute-20261105.1	amd64,arm64
 1.19.7-erlang-28.2-alpine-3.21.9	amd64,arm64
 1.19.7-erlang-28.2-alpine-3.22.7	amd64,arm64
@@ -285382,7 +285382,7 @@
 1.19.7-erlang-28.2-debian-trixie-20261123-slim	amd64,arm64
 1.19.7-erlang-28.2-ubuntu-jammy-20261020	amd64,arm64
 1.19.7-erlang-28.2-ubuntu-jammy-20261110	amd64,arm64
-1.19.7-erlang-28.2-ubuntu-noble-20261024.1	amd64,arm64
+1.19.7-erlang-28.2-ubuntu-noble-20261024.1	amd64
 1.19.7-erlang-28.2-ubuntu-noble-20261110	amd64,arm64
 1.19.7-erlang-28.2-ubuntu-noble-20261110.1	amd64,arm64
 1.19.7-erlang-28.2-ubuntu-resolute-20261024.1	amd64,arm64
@@ -285408,10 +285408,10 @@
 1.19.7-erlang-28.3.3-debian-trixie-20261123-slim	amd64,arm64
 1.19.7-erlang-28.3.3-ubuntu-jammy-20261020	amd64,arm64
 1.19.7-erlang-28.3.3-ubuntu-jammy-20261110	amd64,arm64
-1.19.7-erlang-28.3.3-ubuntu-noble-20261024.1	amd64,arm64
+1.19.7-erlang-28.3.3-ubuntu-noble-20261024.1	amd64
 1.19.7-erlang-28.3.3-ubuntu-noble-20261110	amd64,arm64
 1.19.7-erlang-28.3.3-ubuntu-noble-20261110.1	amd64,arm64
-1.19.7-erlang-28.3.3-ubuntu-resolute-20261024.1	amd64,arm64
+1.19.7-erlang-28.3.3-ubuntu-resolute-20261024.1	amd64
 1.19.7-erlang-28.3.3-ubuntu-resolute-20261105.1	amd64,arm64
 1.19.7-erlang-28.4.3-alpine-3.21.9	amd64,arm64
 1.19.7-erlang-28.4.3-alpine-3.22.7	amd64,arm64
@@ -285420,7 +285420,7 @@
 1.19.7-erlang-28.4.3-alpine-3.23.8	amd64,arm64
 1.19.7-erlang-28.4.3-alpine-3.24.3	amd64,arm64
 1.19.7-erlang-28.4.3-alpine-3.24.4	amd64,arm64
-1.19.7-erlang-28.4.3-debian-bookworm-20261027	amd64,arm64
+1.19.7-erlang-28.4.3-debian-bookworm-20261027	amd64
 1.19.7-erlang-28.4.3-debian-bookworm-20261027-slim	amd64,arm64
 1.19.7-erlang-28.4.3-debian-bookworm-20261104	amd64,arm64
 1.19.7-erlang-28.4.3-debian-bookworm-20261104-slim	amd64,arm64
@@ -309572,7 +309572,7 @@
 1.20.1-erlang-28.4-alpine-3.23.4	
 1.20.1-erlang-28.4-debian-bookworm-20260518	
 1.20.1-erlang-28.4-debian-bookworm-20260518-slim	
-1.20.1-erlang-28.4-debian-bookworm-20260610	
+1.20.1-erlang-28.4-debian-bookworm-20260610	arm64
 1.20.1-erlang-28.4-debian-bookworm-20260610-slim	amd64
 1.20.1-erlang-28.4-debian-bullseye-20260518	
 1.20.1-erlang-28.4-debian-bullseye-20260518-slim	
@@ -309669,7 +309669,7 @@
 1.20.1-erlang-28.5.0.1-alpine-3.22.4	
 1.20.1-erlang-28.5.0.1-alpine-3.23.4	
 1.20.1-erlang-28.5.0.1-debian-bookworm-20260518	
-1.20.1-erlang-28.5.0.1-debian-bookworm-20260518-slim	amd64,arm64
+1.20.1-erlang-28.5.0.1-debian-bookworm-20260518-slim	arm64
 1.20.1-erlang-28.5.0.1-debian-bookworm-20260610	
 1.20.1-erlang-28.5.0.1-debian-bookworm-20260610-slim	
 1.20.1-erlang-28.5.0.1-debian-bullseye-20260518	
@@ -309692,16 +309692,16 @@
 1.20.1-erlang-28.5.0.2-debian-bookworm-20260518	
 1.20.1-erlang-28.5.0.2-debian-bookworm-20260518-slim	amd64,arm64
 1.20.1-erlang-28.5.0.2-debian-bookworm-20260610	
-1.20.1-erlang-28.5.0.2-debian-bookworm-20260610-slim	amd64,arm64
+1.20.1-erlang-28.5.0.2-debian-bookworm-20260610-slim	amd64
 1.20.1-erlang-28.5.0.2-debian-bullseye-20260518	
-1.20.1-erlang-28.5.0.2-debian-bullseye-20260518-slim	amd64
+1.20.1-erlang-28.5.0.2-debian-bullseye-20260518-slim	
 1.20.1-erlang-28.5.0.2-debian-bullseye-20260610	
 1.20.1-erlang-28.5.0.2-debian-bullseye-20260610-slim	
 1.20.1-erlang-28.5.0.2-debian-trixie-20260518	
 1.20.1-erlang-28.5.0.2-debian-trixie-20260518-slim	amd64,arm64
 1.20.1-erlang-28.5.0.2-debian-trixie-20260610	amd64,arm64
 1.20.1-erlang-28.5.0.2-debian-trixie-20260610-slim	amd64,arm64
-1.20.1-erlang-28.5.0.2-ubuntu-jammy-20260509	amd64
+1.20.1-erlang-28.5.0.2-ubuntu-jammy-20260509	
 1.20.1-erlang-28.5.0.2-ubuntu-noble-20260509.1	amd64
 1.20.1-erlang-28.5.0.2-ubuntu-resolute-20260421	
 1.20.1-erlang-28.5.0.2-ubuntu-resolute-20260610	
@@ -309811,7 +309811,7 @@
 1.20.1-erlang-29.0.2-debian-bookworm-20260610	amd64,arm64
 1.20.1-erlang-29.0.2-debian-bookworm-20260610-slim	amd64,arm64
 1.20.1-erlang-29.0.2-debian-bullseye-20260518	
-1.20.1-erlang-29.0.2-debian-bullseye-20260518-slim	amd64,arm64
+1.20.1-erlang-29.0.2-debian-bullseye-20260518-slim	amd64
 1.20.1-erlang-29.0.2-debian-bullseye-20260610	
 1.20.1-erlang-29.0.2-debian-bullseye-20260610-slim	
 1.20.1-erlang-29.0.2-debian-trixie-20260518	
@@ -310268,7 +310268,7 @@
 1.20.2-erlang-29.0.4-ubuntu-noble-20260610	amd64
 1.20.2-erlang-29.0.4-ubuntu-noble-20260730.1	amd64,arm64
 1.20.2-erlang-29.0.4-ubuntu-resolute-20260707	amd64,arm64
-1.20.2-erlang-29.0.4-ubuntu-resolute-20260724.1	
+1.20.2-erlang-29.0.4-ubuntu-resolute-20260724.1	amd64,arm64
 1.20.2-erlang-29.0.5-alpine-3.21.7	
 1.20.2-erlang-29.0.5-alpine-3.22.5	
 1.20.2-erlang-29.0.5-alpine-3.23.5	amd64,arm64
@@ -310291,7 +310291,7 @@
 1.20.3-erlang-27.0.1-debian-bookworm-20260803	
 1.20.3-erlang-27.0.1-debian-bookworm-20260803-slim	
 1.20.3-erlang-27.0.1-debian-bookworm-20260824	
-1.20.3-erlang-27.0.1-debian-bookworm-20260824-slim	amd64,arm64
+1.20.3-erlang-27.0.1-debian-bookworm-20260824-slim	amd64
 1.20.3-erlang-27.0.1-debian-bullseye-20260713	
 1.20.3-erlang-27.0.1-debian-bullseye-20260713-slim	
 1.20.3-erlang-27.0.1-debian-bullseye-20260803	
@@ -310306,7 +310306,7 @@
 1.20.3-erlang-27.0.1-debian-trixie-20260824-slim	
 1.20.3-erlang-27.0.1-ubuntu-jammy-20260627	
 1.20.3-erlang-27.0.1-ubuntu-jammy-20260810	
-1.20.3-erlang-27.0.1-ubuntu-noble-20260730.1	
+1.20.3-erlang-27.0.1-ubuntu-noble-20260730.1	amd64,arm64
 1.20.3-erlang-27.0.1-ubuntu-noble-20260810	
 1.20.3-erlang-27.0.1-ubuntu-resolute-20260724.1	
 1.20.3-erlang-27.0.1-ubuntu-resolute-20260811.1	
@@ -310364,7 +310364,7 @@
 1.20.3-erlang-27.2.4-ubuntu-jammy-20260810	
 1.20.3-erlang-27.2.4-ubuntu-noble-20260730.1	amd64,arm64
 1.20.3-erlang-27.2.4-ubuntu-noble-20260810	
-1.20.3-erlang-27.2.4-ubuntu-resolute-20260724.1	
+1.20.3-erlang-27.2.4-ubuntu-resolute-20260724.1	amd64,arm64
 1.20.3-erlang-27.2.4-ubuntu-resolute-20260811.1	
 1.20.3-erlang-27.3.4.16-alpine-3.21.7	amd64,arm64
 1.20.3-erlang-27.3.4.16-alpine-3.22.5	
@@ -310392,7 +310392,7 @@
 1.20.3-erlang-27.3.4.16-ubuntu-jammy-20260810	
 1.20.3-erlang-27.3.4.16-ubuntu-noble-20260730.1	amd64,arm64
 1.20.3-erlang-27.3.4.16-ubuntu-noble-20260810	arm64
-1.20.3-erlang-27.3.4.16-ubuntu-resolute-20260724.1	
+1.20.3-erlang-27.3.4.16-ubuntu-resolute-20260724.1	amd64,arm64
 1.20.3-erlang-27.3.4.16-ubuntu-resolute-20260811.1	
 1.20.3-erlang-28.0.4-alpine-3.21.7	
 1.20.3-erlang-28.0.4-alpine-3.22.5	
@@ -310472,7 +310472,7 @@
 1.20.3-erlang-28.2-debian-trixie-20260803-slim	
 1.20.3-erlang-28.2-debian-trixie-20260824	
 1.20.3-erlang-28.2-debian-trixie-20260824-slim	
-1.20.3-erlang-28.2-ubuntu-jammy-20260627	
+1.20.3-erlang-28.2-ubuntu-jammy-20260627	amd64,arm64
 1.20.3-erlang-28.2-ubuntu-jammy-20260810	
 1.20.3-erlang-28.2-ubuntu-noble-20260730.1	amd64,arm64
 1.20.3-erlang-28.2-ubuntu-noble-20260810	
@@ -310528,9 +310528,9 @@
 1.20.3-erlang-28.4.3-debian-trixie-20260803-slim	
 1.20.3-erlang-28.4.3-debian-trixie-20260824	amd64
 1.20.3-erlang-28.4.3-debian-trixie-20260824-slim	amd64
-1.20.3-erlang-28.4.3-ubuntu-jammy-20260627	
+1.20.3-erlang-28.4.3-ubuntu-jammy-20260627	amd64,arm64
 1.20.3-erlang-28.4.3-ubuntu-jammy-20260810	
-1.20.3-erlang-28.4.3-ubuntu-noble-20260730.1	arm64
+1.20.3-erlang-28.4.3-ubuntu-noble-20260730.1	amd64,arm64
 1.20.3-erlang-28.4.3-ubuntu-noble-20260810	amd64
 1.20.3-erlang-28.4.3-ubuntu-resolute-20260724.1	
 1.20.3-erlang-28.4.3-ubuntu-resolute-20260811.1	
@@ -310556,7 +310556,7 @@
 1.20.3-erlang-28.5.0.5-debian-trixie-20260803-slim	amd64,arm64
 1.20.3-erlang-28.5.0.5-debian-trixie-20260824	
 1.20.3-erlang-28.5.0.5-debian-trixie-20260824-slim	amd64,arm64
-1.20.3-erlang-28.5.0.5-ubuntu-jammy-20260627	
+1.20.3-erlang-28.5.0.5-ubuntu-jammy-20260627	amd64,arm64
 1.20.3-erlang-28.5.0.5-ubuntu-jammy-20260810	amd64
 1.20.3-erlang-28.5.0.5-ubuntu-noble-20260730.1	
 1.20.3-erlang-28.5.0.5-ubuntu-noble-20260810	amd64,arm64
@@ -310588,7 +310588,7 @@
 1.20.3-erlang-29.0.5-ubuntu-jammy-20260810	amd64,arm64
 1.20.3-erlang-29.0.5-ubuntu-noble-20260730.1	amd64,arm64
 1.20.3-erlang-29.0.5-ubuntu-noble-20260810	amd64,arm64
-1.20.3-erlang-29.0.5-ubuntu-resolute-20260724.1	amd64
+1.20.3-erlang-29.0.5-ubuntu-resolute-20260724.1	amd64,arm64
 1.20.3-erlang-29.0.5-ubuntu-resolute-20260811.1	amd64,arm64
 1.20.4-erlang-27.0.1-alpine-3.21.7	amd64
 1.20.4-erlang-27.0.1-alpine-3.21.8	amd64
@@ -311286,23 +311286,23 @@
 1.20.5-erlang-27.0.1-alpine-3.24.3	amd64,arm64
 1.20.5-erlang-27.0.1-alpine-3.24.4	amd64,arm64
 1.20.5-erlang-27.0.1-debian-bookworm-20261027	amd64,arm64
-1.20.5-erlang-27.0.1-debian-bookworm-20261027-slim	amd64,arm64
+1.20.5-erlang-27.0.1-debian-bookworm-20261027-slim	amd64
 1.20.5-erlang-27.0.1-debian-bookworm-20261104	amd64,arm64
 1.20.5-erlang-27.0.1-debian-bookworm-20261104-slim	amd64,arm64
 1.20.5-erlang-27.0.1-debian-bookworm-20261123	amd64,arm64
 1.20.5-erlang-27.0.1-debian-bookworm-20261123-slim	amd64,arm64
-1.20.5-erlang-27.0.1-debian-trixie-20261027	amd64,arm64
-1.20.5-erlang-27.0.1-debian-trixie-20261027-slim	amd64,arm64
+1.20.5-erlang-27.0.1-debian-trixie-20261027	amd64
+1.20.5-erlang-27.0.1-debian-trixie-20261027-slim	amd64
 1.20.5-erlang-27.0.1-debian-trixie-20261104	amd64,arm64
 1.20.5-erlang-27.0.1-debian-trixie-20261104-slim	amd64,arm64
 1.20.5-erlang-27.0.1-debian-trixie-20261123	amd64,arm64
 1.20.5-erlang-27.0.1-debian-trixie-20261123-slim	amd64,arm64
-1.20.5-erlang-27.0.1-ubuntu-jammy-20261020	amd64,arm64
+1.20.5-erlang-27.0.1-ubuntu-jammy-20261020	amd64
 1.20.5-erlang-27.0.1-ubuntu-jammy-20261110	amd64,arm64
-1.20.5-erlang-27.0.1-ubuntu-noble-20261024.1	amd64,arm64
+1.20.5-erlang-27.0.1-ubuntu-noble-20261024.1	amd64
 1.20.5-erlang-27.0.1-ubuntu-noble-20261110	amd64,arm64
 1.20.5-erlang-27.0.1-ubuntu-noble-20261110.1	amd64,arm64
-1.20.5-erlang-27.0.1-ubuntu-resolute-20261024.1	amd64,arm64
+1.20.5-erlang-27.0.1-ubuntu-resolute-20261024.1	amd64
 1.20.5-erlang-27.0.1-ubuntu-resolute-20261105.1	amd64,arm64
 1.20.5-erlang-27.1.3-alpine-3.21.9	amd64,arm64
 1.20.5-erlang-27.1.3-alpine-3.22.7	amd64,arm64
@@ -311312,23 +311312,23 @@
 1.20.5-erlang-27.1.3-alpine-3.24.3	amd64,arm64
 1.20.5-erlang-27.1.3-alpine-3.24.4	amd64,arm64
 1.20.5-erlang-27.1.3-debian-bookworm-20261027	amd64,arm64
-1.20.5-erlang-27.1.3-debian-bookworm-20261027-slim	amd64,arm64
+1.20.5-erlang-27.1.3-debian-bookworm-20261027-slim	amd64
 1.20.5-erlang-27.1.3-debian-bookworm-20261104	amd64,arm64
 1.20.5-erlang-27.1.3-debian-bookworm-20261104-slim	amd64,arm64
 1.20.5-erlang-27.1.3-debian-bookworm-20261123	amd64,arm64
 1.20.5-erlang-27.1.3-debian-bookworm-20261123-slim	amd64,arm64
-1.20.5-erlang-27.1.3-debian-trixie-20261027	amd64,arm64
+1.20.5-erlang-27.1.3-debian-trixie-20261027	amd64
 1.20.5-erlang-27.1.3-debian-trixie-20261027-slim	amd64,arm64
 1.20.5-erlang-27.1.3-debian-trixie-20261104	amd64,arm64
 1.20.5-erlang-27.1.3-debian-trixie-20261104-slim	amd64,arm64
 1.20.5-erlang-27.1.3-debian-trixie-20261123	amd64,arm64
 1.20.5-erlang-27.1.3-debian-trixie-20261123-slim	amd64,arm64
-1.20.5-erlang-27.1.3-ubuntu-jammy-20261020	amd64,arm64
+1.20.5-erlang-27.1.3-ubuntu-jammy-20261020	amd64
 1.20.5-erlang-27.1.3-ubuntu-jammy-20261110	amd64,arm64
-1.20.5-erlang-27.1.3-ubuntu-noble-20261024.1	amd64,arm64
+1.20.5-erlang-27.1.3-ubuntu-noble-20261024.1	
 1.20.5-erlang-27.1.3-ubuntu-noble-20261110	amd64,arm64
 1.20.5-erlang-27.1.3-ubuntu-noble-20261110.1	amd64,arm64
-1.20.5-erlang-27.1.3-ubuntu-resolute-20261024.1	amd64,arm64
+1.20.5-erlang-27.1.3-ubuntu-resolute-20261024.1	amd64
 1.20.5-erlang-27.1.3-ubuntu-resolute-20261105.1	amd64,arm64
 1.20.5-erlang-27.2.4-alpine-3.21.9	amd64,arm64
 1.20.5-erlang-27.2.4-alpine-3.22.7	amd64,arm64
@@ -311337,8 +311337,8 @@
 1.20.5-erlang-27.2.4-alpine-3.23.8	amd64,arm64
 1.20.5-erlang-27.2.4-alpine-3.24.3	amd64,arm64
 1.20.5-erlang-27.2.4-alpine-3.24.4	amd64,arm64
-1.20.5-erlang-27.2.4-debian-bookworm-20261027	amd64,arm64
-1.20.5-erlang-27.2.4-debian-bookworm-20261027-slim	amd64,arm64
+1.20.5-erlang-27.2.4-debian-bookworm-20261027	amd64
+1.20.5-erlang-27.2.4-debian-bookworm-20261027-slim	amd64
 1.20.5-erlang-27.2.4-debian-bookworm-20261104	amd64,arm64
 1.20.5-erlang-27.2.4-debian-bookworm-20261104-slim	amd64,arm64
 1.20.5-erlang-27.2.4-debian-bookworm-20261123	amd64,arm64
@@ -311351,10 +311351,10 @@
 1.20.5-erlang-27.2.4-debian-trixie-20261123-slim	amd64,arm64
 1.20.5-erlang-27.2.4-ubuntu-jammy-20261020	amd64,arm64
 1.20.5-erlang-27.2.4-ubuntu-jammy-20261110	amd64,arm64
-1.20.5-erlang-27.2.4-ubuntu-noble-20261024.1	amd64,arm64
+1.20.5-erlang-27.2.4-ubuntu-noble-20261024.1	amd64
 1.20.5-erlang-27.2.4-ubuntu-noble-20261110	amd64,arm64
 1.20.5-erlang-27.2.4-ubuntu-noble-20261110.1	amd64,arm64
-1.20.5-erlang-27.2.4-ubuntu-resolute-20261024.1	amd64,arm64
+1.20.5-erlang-27.2.4-ubuntu-resolute-20261024.1	amd64
 1.20.5-erlang-27.2.4-ubuntu-resolute-20261105.1	amd64,arm64
 1.20.5-erlang-27.3.4.19-alpine-3.21.9	amd64,arm64
 1.20.5-erlang-27.3.4.19-alpine-3.22.7	amd64,arm64
@@ -311363,7 +311363,7 @@
 1.20.5-erlang-27.3.4.19-alpine-3.23.8	amd64,arm64
 1.20.5-erlang-27.3.4.19-alpine-3.24.3	amd64,arm64
 1.20.5-erlang-27.3.4.19-alpine-3.24.4	amd64,arm64
-1.20.5-erlang-27.3.4.19-debian-bookworm-20261027	amd64,arm64
+1.20.5-erlang-27.3.4.19-debian-bookworm-20261027	amd64
 1.20.5-erlang-27.3.4.19-debian-bookworm-20261027-slim	amd64,arm64
 1.20.5-erlang-27.3.4.19-debian-bookworm-20261104	amd64,arm64
 1.20.5-erlang-27.3.4.19-debian-bookworm-20261104-slim	amd64,arm64
@@ -311375,12 +311375,12 @@
 1.20.5-erlang-27.3.4.19-debian-trixie-20261104-slim	amd64,arm64
 1.20.5-erlang-27.3.4.19-debian-trixie-20261123	amd64,arm64
 1.20.5-erlang-27.3.4.19-debian-trixie-20261123-slim	amd64,arm64
-1.20.5-erlang-27.3.4.19-ubuntu-jammy-20261020	amd64,arm64
+1.20.5-erlang-27.3.4.19-ubuntu-jammy-20261020	amd64
 1.20.5-erlang-27.3.4.19-ubuntu-jammy-20261110	amd64,arm64
 1.20.5-erlang-27.3.4.19-ubuntu-noble-20261024.1	amd64,arm64
 1.20.5-erlang-27.3.4.19-ubuntu-noble-20261110	amd64,arm64
 1.20.5-erlang-27.3.4.19-ubuntu-noble-20261110.1	amd64,arm64
-1.20.5-erlang-27.3.4.19-ubuntu-resolute-20261024.1	amd64,arm64
+1.20.5-erlang-27.3.4.19-ubuntu-resolute-20261024.1	arm64
 1.20.5-erlang-27.3.4.19-ubuntu-resolute-20261105.1	amd64,arm64
 1.20.5-erlang-27.3.4.20-alpine-3.21.9	amd64,arm64
 1.20.5-erlang-27.3.4.20-alpine-3.22.8	amd64,arm64
@@ -311400,21 +311400,21 @@
 1.20.5-erlang-28.0.4-alpine-3.23.8	amd64,arm64
 1.20.5-erlang-28.0.4-alpine-3.24.3	amd64,arm64
 1.20.5-erlang-28.0.4-alpine-3.24.4	amd64,arm64
-1.20.5-erlang-28.0.4-debian-bookworm-20261027	amd64,arm64
-1.20.5-erlang-28.0.4-debian-bookworm-20261027-slim	amd64,arm64
+1.20.5-erlang-28.0.4-debian-bookworm-20261027	amd64
+1.20.5-erlang-28.0.4-debian-bookworm-20261027-slim	amd64
 1.20.5-erlang-28.0.4-debian-bookworm-20261104	amd64,arm64
 1.20.5-erlang-28.0.4-debian-bookworm-20261104-slim	amd64,arm64
 1.20.5-erlang-28.0.4-debian-bookworm-20261123	amd64,arm64
 1.20.5-erlang-28.0.4-debian-bookworm-20261123-slim	amd64,arm64
-1.20.5-erlang-28.0.4-debian-trixie-20261027	amd64,arm64
-1.20.5-erlang-28.0.4-debian-trixie-20261027-slim	amd64,arm64
+1.20.5-erlang-28.0.4-debian-trixie-20261027	amd64
+1.20.5-erlang-28.0.4-debian-trixie-20261027-slim	amd64
 1.20.5-erlang-28.0.4-debian-trixie-20261104	amd64,arm64
 1.20.5-erlang-28.0.4-debian-trixie-20261104-slim	amd64,arm64
 1.20.5-erlang-28.0.4-debian-trixie-20261123	amd64,arm64
 1.20.5-erlang-28.0.4-debian-trixie-20261123-slim	amd64,arm64
-1.20.5-erlang-28.0.4-ubuntu-jammy-20261020	amd64,arm64
+1.20.5-erlang-28.0.4-ubuntu-jammy-20261020	amd64
 1.20.5-erlang-28.0.4-ubuntu-jammy-20261110	amd64,arm64
-1.20.5-erlang-28.0.4-ubuntu-noble-20261024.1	amd64,arm64
+1.20.5-erlang-28.0.4-ubuntu-noble-20261024.1	amd64
 1.20.5-erlang-28.0.4-ubuntu-noble-20261110	amd64,arm64
 1.20.5-erlang-28.0.4-ubuntu-noble-20261110.1	amd64,arm64
 1.20.5-erlang-28.0.4-ubuntu-resolute-20261024.1	amd64,arm64
@@ -311426,8 +311426,8 @@
 1.20.5-erlang-28.1.1-alpine-3.23.8	amd64,arm64
 1.20.5-erlang-28.1.1-alpine-3.24.3	amd64,arm64
 1.20.5-erlang-28.1.1-alpine-3.24.4	amd64,arm64
-1.20.5-erlang-28.1.1-debian-bookworm-20261027	amd64,arm64
-1.20.5-erlang-28.1.1-debian-bookworm-20261027-slim	amd64,arm64
+1.20.5-erlang-28.1.1-debian-bookworm-20261027	amd64
+1.20.5-erlang-28.1.1-debian-bookworm-20261027-slim	amd64
 1.20.5-erlang-28.1.1-debian-bookworm-20261104	amd64,arm64
 1.20.5-erlang-28.1.1-debian-bookworm-20261104-slim	amd64,arm64
 1.20.5-erlang-28.1.1-debian-bookworm-20261123	amd64,arm64
@@ -311440,7 +311440,7 @@
 1.20.5-erlang-28.1.1-debian-trixie-20261123-slim	amd64,arm64
 1.20.5-erlang-28.1.1-ubuntu-jammy-20261020	amd64,arm64
 1.20.5-erlang-28.1.1-ubuntu-jammy-20261110	amd64,arm64
-1.20.5-erlang-28.1.1-ubuntu-noble-20261024.1	amd64,arm64
+1.20.5-erlang-28.1.1-ubuntu-noble-20261024.1	amd64
 1.20.5-erlang-28.1.1-ubuntu-noble-20261110	amd64,arm64
 1.20.5-erlang-28.1.1-ubuntu-noble-20261110.1	amd64,arm64
 1.20.5-erlang-28.1.1-ubuntu-resolute-20261024.1	amd64,arm64
@@ -311452,24 +311452,24 @@
 1.20.5-erlang-28.2-alpine-3.23.8	amd64,arm64
 1.20.5-erlang-28.2-alpine-3.24.3	amd64,arm64
 1.20.5-erlang-28.2-alpine-3.24.4	amd64,arm64
-1.20.5-erlang-28.2-debian-bookworm-20261027	amd64,arm64
-1.20.5-erlang-28.2-debian-bookworm-20261027-slim	amd64,arm64
+1.20.5-erlang-28.2-debian-bookworm-20261027	amd64
+1.20.5-erlang-28.2-debian-bookworm-20261027-slim	amd64
 1.20.5-erlang-28.2-debian-bookworm-20261104	amd64,arm64
 1.20.5-erlang-28.2-debian-bookworm-20261104-slim	amd64,arm64
 1.20.5-erlang-28.2-debian-bookworm-20261123	amd64,arm64
 1.20.5-erlang-28.2-debian-bookworm-20261123-slim	amd64,arm64
-1.20.5-erlang-28.2-debian-trixie-20261027	amd64,arm64
+1.20.5-erlang-28.2-debian-trixie-20261027	amd64
 1.20.5-erlang-28.2-debian-trixie-20261027-slim	amd64,arm64
 1.20.5-erlang-28.2-debian-trixie-20261104	amd64,arm64
 1.20.5-erlang-28.2-debian-trixie-20261104-slim	amd64,arm64
 1.20.5-erlang-28.2-debian-trixie-20261123	amd64,arm64
 1.20.5-erlang-28.2-debian-trixie-20261123-slim	amd64,arm64
-1.20.5-erlang-28.2-ubuntu-jammy-20261020	amd64,arm64
+1.20.5-erlang-28.2-ubuntu-jammy-20261020	amd64
 1.20.5-erlang-28.2-ubuntu-jammy-20261110	amd64,arm64
 1.20.5-erlang-28.2-ubuntu-noble-20261024.1	amd64,arm64
 1.20.5-erlang-28.2-ubuntu-noble-20261110	amd64,arm64
 1.20.5-erlang-28.2-ubuntu-noble-20261110.1	amd64,arm64
-1.20.5-erlang-28.2-ubuntu-resolute-20261024.1	amd64,arm64
+1.20.5-erlang-28.2-ubuntu-resolute-20261024.1	amd64
 1.20.5-erlang-28.2-ubuntu-resolute-20261105.1	amd64,arm64
 1.20.5-erlang-28.3.3-alpine-3.21.9	amd64,arm64
 1.20.5-erlang-28.3.3-alpine-3.22.7	amd64,arm64
@@ -311478,21 +311478,21 @@
 1.20.5-erlang-28.3.3-alpine-3.23.8	amd64,arm64
 1.20.5-erlang-28.3.3-alpine-3.24.3	amd64,arm64
 1.20.5-erlang-28.3.3-alpine-3.24.4	amd64,arm64
-1.20.5-erlang-28.3.3-debian-bookworm-20261027	amd64,arm64
+1.20.5-erlang-28.3.3-debian-bookworm-20261027	amd64
 1.20.5-erlang-28.3.3-debian-bookworm-20261027-slim	amd64,arm64
 1.20.5-erlang-28.3.3-debian-bookworm-20261104	amd64,arm64
 1.20.5-erlang-28.3.3-debian-bookworm-20261104-slim	amd64,arm64
 1.20.5-erlang-28.3.3-debian-bookworm-20261123	amd64,arm64
 1.20.5-erlang-28.3.3-debian-bookworm-20261123-slim	amd64,arm64
 1.20.5-erlang-28.3.3-debian-trixie-20261027	amd64,arm64
-1.20.5-erlang-28.3.3-debian-trixie-20261027-slim	amd64,arm64
+1.20.5-erlang-28.3.3-debian-trixie-20261027-slim	amd64
 1.20.5-erlang-28.3.3-debian-trixie-20261104	amd64,arm64
 1.20.5-erlang-28.3.3-debian-trixie-20261104-slim	amd64,arm64
 1.20.5-erlang-28.3.3-debian-trixie-20261123	amd64,arm64
 1.20.5-erlang-28.3.3-debian-trixie-20261123-slim	amd64,arm64
-1.20.5-erlang-28.3.3-ubuntu-jammy-20261020	amd64,arm64
+1.20.5-erlang-28.3.3-ubuntu-jammy-20261020	amd64
 1.20.5-erlang-28.3.3-ubuntu-jammy-20261110	amd64,arm64
-1.20.5-erlang-28.3.3-ubuntu-noble-20261024.1	amd64,arm64
+1.20.5-erlang-28.3.3-ubuntu-noble-20261024.1	amd64
 1.20.5-erlang-28.3.3-ubuntu-noble-20261110	amd64,arm64
 1.20.5-erlang-28.3.3-ubuntu-noble-20261110.1	amd64,arm64
 1.20.5-erlang-28.3.3-ubuntu-resolute-20261024.1	amd64,arm64
@@ -311510,7 +311510,7 @@
 1.20.5-erlang-28.4.3-debian-bookworm-20261104-slim	amd64,arm64
 1.20.5-erlang-28.4.3-debian-bookworm-20261123	amd64,arm64
 1.20.5-erlang-28.4.3-debian-bookworm-20261123-slim	amd64,arm64
-1.20.5-erlang-28.4.3-debian-trixie-20261027	amd64,arm64
+1.20.5-erlang-28.4.3-debian-trixie-20261027	amd64
 1.20.5-erlang-28.4.3-debian-trixie-20261027-slim	amd64,arm64
 1.20.5-erlang-28.4.3-debian-trixie-20261104	amd64,arm64
 1.20.5-erlang-28.4.3-debian-trixie-20261104-slim	amd64,arm64
@@ -311518,10 +311518,10 @@
 1.20.5-erlang-28.4.3-debian-trixie-20261123-slim	amd64,arm64
 1.20.5-erlang-28.4.3-ubuntu-jammy-20261020	amd64,arm64
 1.20.5-erlang-28.4.3-ubuntu-jammy-20261110	amd64,arm64
-1.20.5-erlang-28.4.3-ubuntu-noble-20261024.1	amd64,arm64
+1.20.5-erlang-28.4.3-ubuntu-noble-20261024.1	amd64
 1.20.5-erlang-28.4.3-ubuntu-noble-20261110	amd64,arm64
 1.20.5-erlang-28.4.3-ubuntu-noble-20261110.1	amd64,arm64
-1.20.5-erlang-28.4.3-ubuntu-resolute-20261024.1	amd64,arm64
+1.20.5-erlang-28.4.3-ubuntu-resolute-20261024.1	amd64
 1.20.5-erlang-28.4.3-ubuntu-resolute-20261105.1	amd64,arm64
 1.20.5-erlang-28.5.0.8-alpine-3.21.9	amd64,arm64
 1.20.5-erlang-28.5.0.8-alpine-3.22.7	amd64,arm64
@@ -311579,7 +311579,7 @@
 1.20.5-erlang-29.0.6-debian-trixie-20261104-slim	amd64,arm64
 1.20.5-erlang-29.0.6-debian-trixie-20261123	amd64,arm64
 1.20.5-erlang-29.0.6-debian-trixie-20261123-slim	amd64,arm64
-1.20.5-erlang-29.0.6-ubuntu-jammy-20261020	amd64,arm64
+1.20.5-erlang-29.0.6-ubuntu-jammy-20261020	amd64
 1.20.5-erlang-29.0.6-ubuntu-jammy-20261110	amd64,arm64
 1.20.5-erlang-29.0.6-ubuntu-noble-20261024.1	amd64,arm64
 1.20.5-erlang-29.0.6-ubuntu-noble-20261110	amd64,arm64
