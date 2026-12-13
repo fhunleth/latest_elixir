@@ -12449,7 +12449,7 @@
 23.3.4.7-debian-bullseye-20260406	
 23.3.4.7-debian-bullseye-20260406-slim	
 23.3.4.7-debian-bullseye-20260421	
-23.3.4.7-debian-bullseye-20260421-slim	
+23.3.4.7-debian-bullseye-20260421-slim	amd64,arm64
 23.3.4.7-debian-bullseye-20260505	
 23.3.4.7-debian-bullseye-20260505-slim	
 23.3.4.7-debian-bullseye-20260518	
@@ -34676,7 +34676,7 @@
 28.0.4-alpine-3.22.5	
 28.0.4-alpine-3.22.6	
 28.0.4-alpine-3.22.7	amd64,arm64
-28.0.4-alpine-3.22.8	amd64,arm64
+28.0.4-alpine-3.22.8	
 28.0.4-alpine-3.23.0	
 28.0.4-alpine-3.23.2	
 28.0.4-alpine-3.23.3	
@@ -34684,11 +34684,11 @@
 28.0.4-alpine-3.23.5	
 28.0.4-alpine-3.23.6	
 28.0.4-alpine-3.23.7	amd64,arm64
-28.0.4-alpine-3.23.8	amd64,arm64
+28.0.4-alpine-3.23.8	
 28.0.4-alpine-3.24.1	amd64,arm64
 28.0.4-alpine-3.24.2	
 28.0.4-alpine-3.24.3	amd64,arm64
-28.0.4-alpine-3.24.4	amd64,arm64
+28.0.4-alpine-3.24.4	
 28.0.4-debian-bookworm-20250908	
 28.0.4-debian-bookworm-20250908-slim	
 28.0.4-debian-bookworm-20250929	
@@ -34845,7 +34845,7 @@
 28.0.4-ubuntu-jammy-20260810	
 28.0.4-ubuntu-jammy-20260930	amd64,arm64
 28.0.4-ubuntu-jammy-20261020	amd64,arm64
-28.0.4-ubuntu-jammy-20261110	amd64,arm64
+28.0.4-ubuntu-jammy-20261110	
 28.0.4-ubuntu-noble-20250805	
 28.0.4-ubuntu-noble-20250910	
 28.0.4-ubuntu-noble-20250925	
@@ -34865,7 +34865,7 @@
 28.0.4-ubuntu-noble-20260917	amd64,arm64
 28.0.4-ubuntu-noble-20260930.1	amd64,arm64
 28.0.4-ubuntu-noble-20261024.1	amd64,arm64
-28.0.4-ubuntu-noble-20261110	amd64,arm64
+28.0.4-ubuntu-noble-20261110	
 28.0.4-ubuntu-noble-20261110.1	amd64,arm64
 28.0.4-ubuntu-noble-20261120.1	amd64,arm64
 28.0.4-ubuntu-resolute-20260413	
@@ -34880,7 +34880,7 @@
 28.0.4-ubuntu-resolute-20260927	amd64,arm64
 28.0.4-ubuntu-resolute-20261006	amd64,arm64
 28.0.4-ubuntu-resolute-20261024.1	amd64,arm64
-28.0.4-ubuntu-resolute-20261105.1	amd64,arm64
+28.0.4-ubuntu-resolute-20261105.1	
 28.0.4-ubuntu-resolute-20261123	amd64,arm64
 28.1-alpine-3.19.8	
 28.1-alpine-3.19.9	
@@ -35029,7 +35029,7 @@
 28.1.1-alpine-3.22.5	
 28.1.1-alpine-3.22.6	
 28.1.1-alpine-3.22.7	amd64,arm64
-28.1.1-alpine-3.22.8	amd64,arm64
+28.1.1-alpine-3.22.8	
 28.1.1-alpine-3.23.0	
 28.1.1-alpine-3.23.2	
 28.1.1-alpine-3.23.3	
@@ -35037,11 +35037,11 @@
 28.1.1-alpine-3.23.5	amd64,arm64
 28.1.1-alpine-3.23.6	
 28.1.1-alpine-3.23.7	amd64,arm64
-28.1.1-alpine-3.23.8	amd64,arm64
+28.1.1-alpine-3.23.8	
 28.1.1-alpine-3.24.1	amd64,arm64
 28.1.1-alpine-3.24.2	
 28.1.1-alpine-3.24.3	amd64,arm64
-28.1.1-alpine-3.24.4	amd64,arm64
+28.1.1-alpine-3.24.4	
 28.1.1-debian-bookworm-20250929	
 28.1.1-debian-bookworm-20250929-slim	
 28.1.1-debian-bookworm-20251020	
@@ -35191,7 +35191,7 @@
 28.1.1-ubuntu-jammy-20260810	amd64,arm64
 28.1.1-ubuntu-jammy-20260930	amd64,arm64
 28.1.1-ubuntu-jammy-20261020	amd64,arm64
-28.1.1-ubuntu-jammy-20261110	amd64,arm64
+28.1.1-ubuntu-jammy-20261110	
 28.1.1-ubuntu-noble-20251001	
 28.1.1-ubuntu-noble-20251013	
 28.1.1-ubuntu-noble-20260113	
@@ -35208,7 +35208,7 @@
 28.1.1-ubuntu-noble-20260917	amd64,arm64
 28.1.1-ubuntu-noble-20260930.1	amd64,arm64
 28.1.1-ubuntu-noble-20261024.1	amd64,arm64
-28.1.1-ubuntu-noble-20261110	amd64,arm64
+28.1.1-ubuntu-noble-20261110	amd64
 28.1.1-ubuntu-noble-20261110.1	amd64,arm64
 28.1.1-ubuntu-noble-20261120.1	amd64,arm64
 28.1.1-ubuntu-resolute-20260413	
@@ -35223,7 +35223,7 @@
 28.1.1-ubuntu-resolute-20260927	
 28.1.1-ubuntu-resolute-20261006	amd64,arm64
 28.1.1-ubuntu-resolute-20261024.1	amd64,arm64
-28.1.1-ubuntu-resolute-20261105.1	amd64,arm64
+28.1.1-ubuntu-resolute-20261105.1	
 28.1.1-ubuntu-resolute-20261123	amd64,arm64
 28.2-alpine-3.19.9	
 28.2-alpine-3.20.8	
@@ -35239,7 +35239,7 @@
 28.2-alpine-3.22.5	amd64,arm64
 28.2-alpine-3.22.6	
 28.2-alpine-3.22.7	amd64,arm64
-28.2-alpine-3.22.8	amd64,arm64
+28.2-alpine-3.22.8	
 28.2-alpine-3.23.0	
 28.2-alpine-3.23.2	
 28.2-alpine-3.23.3	
@@ -35247,11 +35247,11 @@
 28.2-alpine-3.23.5	
 28.2-alpine-3.23.6	
 28.2-alpine-3.23.7	amd64,arm64
-28.2-alpine-3.23.8	amd64,arm64
+28.2-alpine-3.23.8	
 28.2-alpine-3.24.1	amd64,arm64
 28.2-alpine-3.24.2	amd64,arm64
 28.2-alpine-3.24.3	amd64,arm64
-28.2-alpine-3.24.4	amd64,arm64
+28.2-alpine-3.24.4	
 28.2-debian-bookworm-20251117	
 28.2-debian-bookworm-20251117-slim	
 28.2-debian-bookworm-20251208	
@@ -35382,7 +35382,7 @@
 28.2-ubuntu-jammy-20260810	amd64,arm64
 28.2-ubuntu-jammy-20260930	amd64,arm64
 28.2-ubuntu-jammy-20261020	amd64,arm64
-28.2-ubuntu-jammy-20261110	amd64,arm64
+28.2-ubuntu-jammy-20261110	
 28.2-ubuntu-noble-20251013	amd64,arm64
 28.2-ubuntu-noble-20260113	
 28.2-ubuntu-noble-20260210.1	
@@ -35398,7 +35398,7 @@
 28.2-ubuntu-noble-20260917	amd64,arm64
 28.2-ubuntu-noble-20260930.1	amd64,arm64
 28.2-ubuntu-noble-20261024.1	amd64,arm64
-28.2-ubuntu-noble-20261110	amd64,arm64
+28.2-ubuntu-noble-20261110	
 28.2-ubuntu-noble-20261110.1	amd64,arm64
 28.2-ubuntu-noble-20261120.1	amd64,arm64
 28.2-ubuntu-resolute-20260413	
@@ -35413,7 +35413,7 @@
 28.2-ubuntu-resolute-20260927	amd64,arm64
 28.2-ubuntu-resolute-20261006	amd64,arm64
 28.2-ubuntu-resolute-20261024.1	amd64,arm64
-28.2-ubuntu-resolute-20261105.1	amd64,arm64
+28.2-ubuntu-resolute-20261105.1	
 28.2-ubuntu-resolute-20261123	amd64,arm64
 28.3-alpine-3.19.9	
 28.3-alpine-3.20.8	
@@ -35666,17 +35666,17 @@
 28.3.3-alpine-3.22.5	
 28.3.3-alpine-3.22.6	
 28.3.3-alpine-3.22.7	amd64,arm64
-28.3.3-alpine-3.22.8	amd64,arm64
+28.3.3-alpine-3.22.8	
 28.3.3-alpine-3.23.3	
 28.3.3-alpine-3.23.4	
 28.3.3-alpine-3.23.5	
 28.3.3-alpine-3.23.6	
 28.3.3-alpine-3.23.7	amd64,arm64
-28.3.3-alpine-3.23.8	amd64,arm64
+28.3.3-alpine-3.23.8	
 28.3.3-alpine-3.24.1	amd64,arm64
 28.3.3-alpine-3.24.2	
 28.3.3-alpine-3.24.3	amd64,arm64
-28.3.3-alpine-3.24.4	amd64,arm64
+28.3.3-alpine-3.24.4	
 28.3.3-debian-bookworm-20260223	
 28.3.3-debian-bookworm-20260223-slim	
 28.3.3-debian-bookworm-20260316	
@@ -35776,7 +35776,7 @@
 28.3.3-ubuntu-jammy-20260810	amd64,arm64
 28.3.3-ubuntu-jammy-20260930	amd64,arm64
 28.3.3-ubuntu-jammy-20261020	amd64,arm64
-28.3.3-ubuntu-jammy-20261110	amd64,arm64
+28.3.3-ubuntu-jammy-20261110	
 28.3.3-ubuntu-noble-20260210.1	amd64,arm64
 28.3.3-ubuntu-noble-20260217	
 28.3.3-ubuntu-noble-20260324	
@@ -35790,7 +35790,7 @@
 28.3.3-ubuntu-noble-20260917	amd64,arm64
 28.3.3-ubuntu-noble-20260930.1	amd64,arm64
 28.3.3-ubuntu-noble-20261024.1	amd64,arm64
-28.3.3-ubuntu-noble-20261110	amd64,arm64
+28.3.3-ubuntu-noble-20261110	
 28.3.3-ubuntu-noble-20261110.1	amd64,arm64
 28.3.3-ubuntu-noble-20261120.1	amd64,arm64
 28.3.3-ubuntu-resolute-20260413	
@@ -35805,7 +35805,7 @@
 28.3.3-ubuntu-resolute-20260927	amd64,arm64
 28.3.3-ubuntu-resolute-20261006	amd64,arm64
 28.3.3-ubuntu-resolute-20261024.1	amd64,arm64
-28.3.3-ubuntu-resolute-20261105.1	amd64,arm64
+28.3.3-ubuntu-resolute-20261105.1	
 28.3.3-ubuntu-resolute-20261123	amd64,arm64
 28.4-alpine-3.20.9	
 28.4-alpine-3.21.6	
@@ -35985,16 +35985,16 @@
 28.4.3-alpine-3.22.5	
 28.4.3-alpine-3.22.6	amd64,arm64
 28.4.3-alpine-3.22.7	amd64,arm64
-28.4.3-alpine-3.22.8	amd64,arm64
+28.4.3-alpine-3.22.8	
 28.4.3-alpine-3.23.4	
 28.4.3-alpine-3.23.5	
 28.4.3-alpine-3.23.6	
 28.4.3-alpine-3.23.7	amd64,arm64
-28.4.3-alpine-3.23.8	amd64,arm64
+28.4.3-alpine-3.23.8	
 28.4.3-alpine-3.24.1	amd64,arm64
 28.4.3-alpine-3.24.2	
 28.4.3-alpine-3.24.3	amd64,arm64
-28.4.3-alpine-3.24.4	amd64,arm64
+28.4.3-alpine-3.24.4	
 28.4.3-debian-bookworm-20260406	
 28.4.3-debian-bookworm-20260406-slim	
 28.4.3-debian-bookworm-20260421	
@@ -36091,7 +36091,7 @@
 28.4.3-ubuntu-noble-20260917	amd64,arm64
 28.4.3-ubuntu-noble-20260930.1	amd64,arm64
 28.4.3-ubuntu-noble-20261024.1	amd64,arm64
-28.4.3-ubuntu-noble-20261110	amd64,arm64
+28.4.3-ubuntu-noble-20261110	
 28.4.3-ubuntu-noble-20261110.1	amd64,arm64
 28.4.3-ubuntu-noble-20261120.1	amd64,arm64
 28.4.3-ubuntu-resolute-20260413	
@@ -36106,7 +36106,7 @@
 28.4.3-ubuntu-resolute-20260927	amd64,arm64
 28.4.3-ubuntu-resolute-20261006	amd64,arm64
 28.4.3-ubuntu-resolute-20261024.1	amd64,arm64
-28.4.3-ubuntu-resolute-20261105.1	amd64,arm64
+28.4.3-ubuntu-resolute-20261105.1	
 28.4.3-ubuntu-resolute-20261123	amd64,arm64
 28.5-alpine-3.20.9	
 28.5-alpine-3.21.7	
@@ -36345,16 +36345,16 @@
 28.5.0.8-ubuntu-jammy-20260810	amd64,arm64
 28.5.0.8-ubuntu-jammy-20260930	amd64,arm64
 28.5.0.8-ubuntu-jammy-20261020	amd64,arm64
-28.5.0.8-ubuntu-jammy-20261110	amd64,arm64
+28.5.0.8-ubuntu-jammy-20261110	
 28.5.0.8-ubuntu-noble-20260917	amd64,arm64
 28.5.0.8-ubuntu-noble-20260930.1	amd64,arm64
 28.5.0.8-ubuntu-noble-20261024.1	amd64,arm64
-28.5.0.8-ubuntu-noble-20261110	amd64,arm64
+28.5.0.8-ubuntu-noble-20261110	
 28.5.0.8-ubuntu-noble-20261110.1	amd64,arm64
 28.5.0.8-ubuntu-resolute-20260927	amd64,arm64
 28.5.0.8-ubuntu-resolute-20261006	amd64,arm64
 28.5.0.8-ubuntu-resolute-20261024.1	amd64,arm64
-28.5.0.8-ubuntu-resolute-20261105.1	amd64,arm64
+28.5.0.8-ubuntu-resolute-20261105.1	
 28.5.0.9-alpine-3.21.9	amd64,arm64
 28.5.0.9-alpine-3.22.8	amd64,arm64
 28.5.0.9-alpine-3.23.8	amd64,arm64
@@ -36725,14 +36725,14 @@
 29.0.6-ubuntu-jammy-20260810	
 29.0.6-ubuntu-jammy-20260930	amd64,arm64
 29.0.6-ubuntu-jammy-20261020	amd64,arm64
-29.0.6-ubuntu-jammy-20261110	amd64,arm64
+29.0.6-ubuntu-jammy-20261110	amd64
 29.0.6-ubuntu-noble-20260810	
 29.0.6-ubuntu-noble-20260905	amd64,arm64
 29.0.6-ubuntu-noble-20260911	
 29.0.6-ubuntu-noble-20260917	amd64,arm64
 29.0.6-ubuntu-noble-20260930.1	amd64,arm64
 29.0.6-ubuntu-noble-20261024.1	amd64,arm64
-29.0.6-ubuntu-noble-20261110	amd64,arm64
+29.0.6-ubuntu-noble-20261110	
 29.0.6-ubuntu-noble-20261110.1	amd64,arm64
 29.0.6-ubuntu-noble-20261120.1	amd64,arm64
 29.0.6-ubuntu-resolute-20260811.1	
@@ -36741,7 +36741,7 @@
 29.0.6-ubuntu-resolute-20260927	amd64,arm64
 29.0.6-ubuntu-resolute-20261006	amd64,arm64
 29.0.6-ubuntu-resolute-20261024.1	amd64,arm64
-29.0.6-ubuntu-resolute-20261105.1	amd64,arm64
+29.0.6-ubuntu-resolute-20261105.1	
 29.0.6-ubuntu-resolute-20261123	amd64,arm64
 29.1-alpine-3.21.7	amd64,arm64
 29.1-alpine-3.21.8	
@@ -36813,11 +36813,11 @@
 29.1.2-ubuntu-jammy-20260810	amd64,arm64
 29.1.2-ubuntu-jammy-20260930	amd64,arm64
 29.1.2-ubuntu-jammy-20261020	amd64,arm64
-29.1.2-ubuntu-jammy-20261110	amd64,arm64
+29.1.2-ubuntu-jammy-20261110	
 29.1.2-ubuntu-noble-20260917	amd64,arm64
 29.1.2-ubuntu-noble-20260930.1	amd64,arm64
 29.1.2-ubuntu-noble-20261024.1	amd64,arm64
-29.1.2-ubuntu-noble-20261110	amd64,arm64
+29.1.2-ubuntu-noble-20261110	
 29.1.2-ubuntu-noble-20261110.1	amd64,arm64
 29.1.2-ubuntu-resolute-20260927	amd64,arm64
 29.1.2-ubuntu-resolute-20261006	amd64,arm64
