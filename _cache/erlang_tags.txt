@@ -4614,8 +4614,8 @@
 21.2.7-debian-bullseye-20260713-slim	
 21.2.7-debian-bullseye-20260803	
 21.2.7-debian-bullseye-20260803-slim	
-21.2.7-debian-bullseye-20260824	
-21.2.7-debian-bullseye-20260824-slim	
+21.2.7-debian-bullseye-20260824	amd64,arm64
+21.2.7-debian-bullseye-20260824-slim	amd64,arm64
 21.2.7-debian-buster-20200224	
 21.2.7-debian-buster-20210902-slim	
 21.2.7-debian-buster-20230522	
@@ -5950,8 +5950,8 @@
 21.3.8.24-debian-bullseye-20260713-slim	
 21.3.8.24-debian-bullseye-20260803	
 21.3.8.24-debian-bullseye-20260803-slim	
-21.3.8.24-debian-bullseye-20260824	
-21.3.8.24-debian-bullseye-20260824-slim	
+21.3.8.24-debian-bullseye-20260824	amd64,arm64
+21.3.8.24-debian-bullseye-20260824-slim	amd64,arm64
 21.3.8.24-debian-buster-20210326	
 21.3.8.24-debian-buster-20210902-slim	
 21.3.8.24-debian-buster-20230612	
@@ -6908,8 +6908,8 @@
 22.0.7-debian-bullseye-20260713-slim	
 22.0.7-debian-bullseye-20260803	
 22.0.7-debian-bullseye-20260803-slim	
-22.0.7-debian-bullseye-20260824	
-22.0.7-debian-bullseye-20260824-slim	
+22.0.7-debian-bullseye-20260824	amd64,arm64
+22.0.7-debian-bullseye-20260824-slim	amd64,arm64
 22.0.7-debian-buster-20200224	
 22.0.7-debian-buster-20210902-slim	
 22.0.7-debian-buster-20230522	
@@ -7479,8 +7479,8 @@
 22.1.8.1-debian-bullseye-20260713-slim	
 22.1.8.1-debian-bullseye-20260803	
 22.1.8.1-debian-bullseye-20260803-slim	
-22.1.8.1-debian-bullseye-20260824	
-22.1.8.1-debian-bullseye-20260824-slim	
+22.1.8.1-debian-bullseye-20260824	amd64,arm64
+22.1.8.1-debian-bullseye-20260824-slim	amd64,arm64
 22.1.8.1-debian-buster-20200511	
 22.1.8.1-debian-buster-20210902-slim	
 22.1.8.1-debian-buster-20230522	
@@ -8004,8 +8004,8 @@
 22.2.8-debian-bullseye-20260713-slim	
 22.2.8-debian-bullseye-20260803	
 22.2.8-debian-bullseye-20260803-slim	
-22.2.8-debian-bullseye-20260824	
-22.2.8-debian-bullseye-20260824-slim	
+22.2.8-debian-bullseye-20260824	amd64,arm64
+22.2.8-debian-bullseye-20260824-slim	amd64,arm64
 22.2.8-debian-buster-20200224	
 22.2.8-debian-buster-20210902-slim	
 22.2.8-debian-buster-20230522	
@@ -9291,7 +9291,7 @@
 22.3.4.27-debian-bullseye-20260713-slim	
 22.3.4.27-debian-bullseye-20260803	
 22.3.4.27-debian-bullseye-20260803-slim	
-22.3.4.27-debian-bullseye-20260824	
+22.3.4.27-debian-bullseye-20260824	amd64,arm64
 22.3.4.27-debian-bullseye-20260824-slim	amd64,arm64
 22.3.4.27-debian-buster-20240130	
 22.3.4.27-debian-buster-20240130-slim	
@@ -30208,7 +30208,7 @@
 27.1.1-debian-bookworm-20260518	
 27.1.1-debian-bookworm-20260518-slim	
 27.1.1-debian-bookworm-20260610	
-27.1.1-debian-bookworm-20260610-slim	
+27.1.1-debian-bookworm-20260610-slim	amd64
 27.1.1-debian-bullseye-20240926	
 27.1.1-debian-bullseye-20240926-slim	
 27.1.1-debian-bullseye-20241016	
@@ -32691,7 +32691,7 @@
 27.3.4.19-alpine-3.23.8	
 27.3.4.19-alpine-3.24.2	amd64,arm64
 27.3.4.19-alpine-3.24.3	amd64,arm64
-27.3.4.19-alpine-3.24.4	amd64,arm64
+27.3.4.19-alpine-3.24.4	
 27.3.4.19-debian-bookworm-20261005	amd64,arm64
 27.3.4.19-debian-bookworm-20261005-slim	amd64,arm64
 27.3.4.19-debian-bookworm-20261020	amd64,arm64
