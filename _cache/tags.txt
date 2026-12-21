@@ -18807,7 +18807,7 @@
 1.10.4-erlang-23.3.4-debian-bullseye-20260518	
 1.10.4-erlang-23.3.4-debian-bullseye-20260518-slim	
 1.10.4-erlang-23.3.4-debian-bullseye-20260610	
-1.10.4-erlang-23.3.4-debian-bullseye-20260610-slim	
+1.10.4-erlang-23.3.4-debian-bullseye-20260610-slim	amd64
 1.10.4-erlang-23.3.4-debian-buster-20210326	
 1.10.4-erlang-23.3.4-debian-buster-20210902-slim	
 1.10.4-erlang-23.3.4-debian-jessie-20210326	
@@ -249121,7 +249121,7 @@
 1.18.6-erlang-25.0.4-ubuntu-jammy-20261020	amd64,arm64
 1.18.6-erlang-25.0.4-ubuntu-jammy-20261110	amd64,arm64
 1.18.6-erlang-25.0.4-ubuntu-noble-20261024.1	amd64,arm64
-1.18.6-erlang-25.0.4-ubuntu-noble-20261110	amd64,arm64
+1.18.6-erlang-25.0.4-ubuntu-noble-20261110	amd64
 1.18.6-erlang-25.0.4-ubuntu-noble-20261110.1	amd64,arm64
 1.18.6-erlang-25.0.4-ubuntu-noble-20261120.1	amd64,arm64
 1.18.6-erlang-25.0.4-ubuntu-noble-20261214	amd64,arm64
@@ -249147,7 +249147,7 @@
 1.18.6-erlang-25.1.2.1-ubuntu-jammy-20261020	amd64,arm64
 1.18.6-erlang-25.1.2.1-ubuntu-jammy-20261110	amd64,arm64
 1.18.6-erlang-25.1.2.1-ubuntu-noble-20261024.1	amd64,arm64
-1.18.6-erlang-25.1.2.1-ubuntu-noble-20261110	amd64,arm64
+1.18.6-erlang-25.1.2.1-ubuntu-noble-20261110	amd64
 1.18.6-erlang-25.1.2.1-ubuntu-noble-20261110.1	amd64,arm64
 1.18.6-erlang-25.1.2.1-ubuntu-noble-20261120.1	amd64,arm64
 1.18.6-erlang-25.1.2.1-ubuntu-noble-20261214	amd64,arm64
@@ -249173,7 +249173,7 @@
 1.18.6-erlang-25.2.3-ubuntu-jammy-20261020	amd64,arm64
 1.18.6-erlang-25.2.3-ubuntu-jammy-20261110	amd64,arm64
 1.18.6-erlang-25.2.3-ubuntu-noble-20261024.1	amd64,arm64
-1.18.6-erlang-25.2.3-ubuntu-noble-20261110	amd64,arm64
+1.18.6-erlang-25.2.3-ubuntu-noble-20261110	amd64
 1.18.6-erlang-25.2.3-ubuntu-noble-20261110.1	amd64,arm64
 1.18.6-erlang-25.2.3-ubuntu-noble-20261120.1	amd64,arm64
 1.18.6-erlang-25.2.3-ubuntu-noble-20261214	amd64,arm64
@@ -249199,7 +249199,7 @@
 1.18.6-erlang-25.3.2.21-ubuntu-jammy-20261020	amd64,arm64
 1.18.6-erlang-25.3.2.21-ubuntu-jammy-20261110	amd64,arm64
 1.18.6-erlang-25.3.2.21-ubuntu-noble-20261024.1	amd64,arm64
-1.18.6-erlang-25.3.2.21-ubuntu-noble-20261110	amd64,arm64
+1.18.6-erlang-25.3.2.21-ubuntu-noble-20261110	amd64
 1.18.6-erlang-25.3.2.21-ubuntu-noble-20261110.1	amd64,arm64
 1.18.6-erlang-25.3.2.21-ubuntu-noble-20261120.1	amd64,arm64
 1.18.6-erlang-25.3.2.21-ubuntu-noble-20261214	amd64,arm64
@@ -249231,12 +249231,12 @@
 1.18.6-erlang-26.0.2-ubuntu-jammy-20261020	amd64,arm64
 1.18.6-erlang-26.0.2-ubuntu-jammy-20261110	amd64,arm64
 1.18.6-erlang-26.0.2-ubuntu-noble-20261024.1	amd64,arm64
-1.18.6-erlang-26.0.2-ubuntu-noble-20261110	amd64,arm64
-1.18.6-erlang-26.0.2-ubuntu-noble-20261110.1	amd64,arm64
+1.18.6-erlang-26.0.2-ubuntu-noble-20261110	amd64
+1.18.6-erlang-26.0.2-ubuntu-noble-20261110.1	amd64
 1.18.6-erlang-26.0.2-ubuntu-noble-20261120.1	amd64,arm64
 1.18.6-erlang-26.0.2-ubuntu-noble-20261214	amd64,arm64
 1.18.6-erlang-26.0.2-ubuntu-resolute-20261024.1	amd64,arm64
-1.18.6-erlang-26.0.2-ubuntu-resolute-20261105.1	amd64,arm64
+1.18.6-erlang-26.0.2-ubuntu-resolute-20261105.1	amd64
 1.18.6-erlang-26.0.2-ubuntu-resolute-20261123	amd64,arm64
 1.18.6-erlang-26.1.2-alpine-3.21.9	amd64,arm64
 1.18.6-erlang-26.1.2-alpine-3.22.7	amd64,arm64
@@ -249266,8 +249266,8 @@
 1.18.6-erlang-26.1.2-ubuntu-jammy-20261020	amd64,arm64
 1.18.6-erlang-26.1.2-ubuntu-jammy-20261110	amd64,arm64
 1.18.6-erlang-26.1.2-ubuntu-noble-20261024.1	amd64,arm64
-1.18.6-erlang-26.1.2-ubuntu-noble-20261110	amd64,arm64
-1.18.6-erlang-26.1.2-ubuntu-noble-20261110.1	amd64,arm64
+1.18.6-erlang-26.1.2-ubuntu-noble-20261110	amd64
+1.18.6-erlang-26.1.2-ubuntu-noble-20261110.1	amd64
 1.18.6-erlang-26.1.2-ubuntu-noble-20261120.1	amd64,arm64
 1.18.6-erlang-26.1.2-ubuntu-noble-20261214	amd64,arm64
 1.18.6-erlang-26.1.2-ubuntu-resolute-20261024.1	amd64,arm64
@@ -249302,7 +249302,7 @@
 1.18.6-erlang-26.2.5.21-ubuntu-jammy-20261110	amd64,arm64
 1.18.6-erlang-26.2.5.21-ubuntu-noble-20261024.1	amd64,arm64
 1.18.6-erlang-26.2.5.21-ubuntu-noble-20261110	amd64,arm64
-1.18.6-erlang-26.2.5.21-ubuntu-noble-20261110.1	amd64,arm64
+1.18.6-erlang-26.2.5.21-ubuntu-noble-20261110.1	amd64
 1.18.6-erlang-26.2.5.21-ubuntu-noble-20261120.1	amd64,arm64
 1.18.6-erlang-26.2.5.21-ubuntu-noble-20261214	amd64,arm64
 1.18.6-erlang-26.2.5.21-ubuntu-resolute-20261024.1	amd64,arm64
@@ -249337,7 +249337,7 @@
 1.18.6-erlang-27.0.1-ubuntu-jammy-20261110	amd64,arm64
 1.18.6-erlang-27.0.1-ubuntu-noble-20261024.1	amd64,arm64
 1.18.6-erlang-27.0.1-ubuntu-noble-20261110	amd64,arm64
-1.18.6-erlang-27.0.1-ubuntu-noble-20261110.1	amd64,arm64
+1.18.6-erlang-27.0.1-ubuntu-noble-20261110.1	amd64
 1.18.6-erlang-27.0.1-ubuntu-noble-20261120.1	amd64,arm64
 1.18.6-erlang-27.0.1-ubuntu-noble-20261214	amd64,arm64
 1.18.6-erlang-27.0.1-ubuntu-resolute-20261024.1	amd64,arm64
@@ -249372,7 +249372,7 @@
 1.18.6-erlang-27.1.3-ubuntu-jammy-20261110	amd64,arm64
 1.18.6-erlang-27.1.3-ubuntu-noble-20261024.1	amd64,arm64
 1.18.6-erlang-27.1.3-ubuntu-noble-20261110	amd64,arm64
-1.18.6-erlang-27.1.3-ubuntu-noble-20261110.1	amd64,arm64
+1.18.6-erlang-27.1.3-ubuntu-noble-20261110.1	amd64
 1.18.6-erlang-27.1.3-ubuntu-noble-20261120.1	amd64,arm64
 1.18.6-erlang-27.1.3-ubuntu-noble-20261214	amd64,arm64
 1.18.6-erlang-27.1.3-ubuntu-resolute-20261024.1	amd64,arm64
@@ -249407,7 +249407,7 @@
 1.18.6-erlang-27.2.4-ubuntu-jammy-20261110	amd64,arm64
 1.18.6-erlang-27.2.4-ubuntu-noble-20261024.1	amd64,arm64
 1.18.6-erlang-27.2.4-ubuntu-noble-20261110	amd64,arm64
-1.18.6-erlang-27.2.4-ubuntu-noble-20261110.1	amd64,arm64
+1.18.6-erlang-27.2.4-ubuntu-noble-20261110.1	amd64
 1.18.6-erlang-27.2.4-ubuntu-noble-20261120.1	amd64,arm64
 1.18.6-erlang-27.2.4-ubuntu-noble-20261214	amd64,arm64
 1.18.6-erlang-27.2.4-ubuntu-resolute-20261024.1	amd64,arm64
@@ -254001,7 +254001,7 @@
 1.19.0-erlang-28.5-debian-bookworm-20260505-slim	
 1.19.0-erlang-28.5-debian-bookworm-20260518	
 1.19.0-erlang-28.5-debian-bookworm-20260518-slim	
-1.19.0-erlang-28.5-debian-bookworm-20260610	
+1.19.0-erlang-28.5-debian-bookworm-20260610	amd64
 1.19.0-erlang-28.5-debian-bookworm-20260610-slim	
 1.19.0-erlang-28.5-debian-bullseye-20260421	
 1.19.0-erlang-28.5-debian-bullseye-20260421-slim	
@@ -254011,7 +254011,7 @@
 1.19.0-erlang-28.5-debian-bullseye-20260518-slim	
 1.19.0-erlang-28.5-debian-bullseye-20260610	
 1.19.0-erlang-28.5-debian-bullseye-20260610-slim	
-1.19.0-erlang-28.5-debian-trixie-20260421	
+1.19.0-erlang-28.5-debian-trixie-20260421	amd64,arm64
 1.19.0-erlang-28.5-debian-trixie-20260421-slim	
 1.19.0-erlang-28.5-debian-trixie-20260505	
 1.19.0-erlang-28.5-debian-trixie-20260505-slim	
@@ -284637,7 +284637,7 @@
 1.19.5-erlang-28.5-debian-bullseye-20260505	
 1.19.5-erlang-28.5-debian-bullseye-20260505-slim	
 1.19.5-erlang-28.5-debian-bullseye-20260518	
-1.19.5-erlang-28.5-debian-bullseye-20260518-slim	
+1.19.5-erlang-28.5-debian-bullseye-20260518-slim	amd64
 1.19.5-erlang-28.5-debian-bullseye-20260610	amd64,arm64
 1.19.5-erlang-28.5-debian-bullseye-20260610-slim	amd64,arm64
 1.19.5-erlang-28.5-debian-trixie-20260421	amd64
@@ -285503,11 +285503,11 @@
 1.19.7-erlang-26.0.2-ubuntu-jammy-20261110	amd64,arm64
 1.19.7-erlang-26.0.2-ubuntu-noble-20261024.1	amd64,arm64
 1.19.7-erlang-26.0.2-ubuntu-noble-20261110	amd64,arm64
-1.19.7-erlang-26.0.2-ubuntu-noble-20261110.1	amd64,arm64
+1.19.7-erlang-26.0.2-ubuntu-noble-20261110.1	amd64
 1.19.7-erlang-26.0.2-ubuntu-noble-20261120.1	amd64,arm64
 1.19.7-erlang-26.0.2-ubuntu-noble-20261214	amd64,arm64
 1.19.7-erlang-26.0.2-ubuntu-resolute-20261024.1	amd64,arm64
-1.19.7-erlang-26.0.2-ubuntu-resolute-20261105.1	amd64,arm64
+1.19.7-erlang-26.0.2-ubuntu-resolute-20261105.1	amd64
 1.19.7-erlang-26.0.2-ubuntu-resolute-20261123	amd64,arm64
 1.19.7-erlang-26.1.2-alpine-3.21.9	amd64,arm64
 1.19.7-erlang-26.1.2-alpine-3.22.7	amd64,arm64
@@ -285537,8 +285537,8 @@
 1.19.7-erlang-26.1.2-ubuntu-jammy-20261020	amd64,arm64
 1.19.7-erlang-26.1.2-ubuntu-jammy-20261110	amd64,arm64
 1.19.7-erlang-26.1.2-ubuntu-noble-20261024.1	amd64,arm64
-1.19.7-erlang-26.1.2-ubuntu-noble-20261110	amd64,arm64
-1.19.7-erlang-26.1.2-ubuntu-noble-20261110.1	amd64,arm64
+1.19.7-erlang-26.1.2-ubuntu-noble-20261110	amd64
+1.19.7-erlang-26.1.2-ubuntu-noble-20261110.1	amd64
 1.19.7-erlang-26.1.2-ubuntu-noble-20261120.1	amd64,arm64
 1.19.7-erlang-26.1.2-ubuntu-noble-20261214	amd64,arm64
 1.19.7-erlang-26.1.2-ubuntu-resolute-20261024.1	amd64,arm64
@@ -285573,7 +285573,7 @@
 1.19.7-erlang-26.2.5.21-ubuntu-jammy-20261110	amd64,arm64
 1.19.7-erlang-26.2.5.21-ubuntu-noble-20261024.1	amd64,arm64
 1.19.7-erlang-26.2.5.21-ubuntu-noble-20261110	amd64,arm64
-1.19.7-erlang-26.2.5.21-ubuntu-noble-20261110.1	amd64,arm64
+1.19.7-erlang-26.2.5.21-ubuntu-noble-20261110.1	amd64
 1.19.7-erlang-26.2.5.21-ubuntu-noble-20261120.1	amd64,arm64
 1.19.7-erlang-26.2.5.21-ubuntu-noble-20261214	amd64,arm64
 1.19.7-erlang-26.2.5.21-ubuntu-resolute-20261024.1	amd64,arm64
@@ -285608,7 +285608,7 @@
 1.19.7-erlang-27.0.1-ubuntu-jammy-20261110	amd64,arm64
 1.19.7-erlang-27.0.1-ubuntu-noble-20261024.1	amd64,arm64
 1.19.7-erlang-27.0.1-ubuntu-noble-20261110	amd64,arm64
-1.19.7-erlang-27.0.1-ubuntu-noble-20261110.1	amd64,arm64
+1.19.7-erlang-27.0.1-ubuntu-noble-20261110.1	amd64
 1.19.7-erlang-27.0.1-ubuntu-noble-20261120.1	amd64,arm64
 1.19.7-erlang-27.0.1-ubuntu-noble-20261214	amd64,arm64
 1.19.7-erlang-27.0.1-ubuntu-resolute-20261024.1	amd64,arm64
@@ -285643,7 +285643,7 @@
 1.19.7-erlang-27.1.3-ubuntu-jammy-20261110	amd64,arm64
 1.19.7-erlang-27.1.3-ubuntu-noble-20261024.1	amd64,arm64
 1.19.7-erlang-27.1.3-ubuntu-noble-20261110	amd64,arm64
-1.19.7-erlang-27.1.3-ubuntu-noble-20261110.1	amd64,arm64
+1.19.7-erlang-27.1.3-ubuntu-noble-20261110.1	amd64
 1.19.7-erlang-27.1.3-ubuntu-noble-20261120.1	amd64,arm64
 1.19.7-erlang-27.1.3-ubuntu-noble-20261214	amd64,arm64
 1.19.7-erlang-27.1.3-ubuntu-resolute-20261024.1	amd64,arm64
@@ -285678,7 +285678,7 @@
 1.19.7-erlang-27.2.4-ubuntu-jammy-20261110	amd64,arm64
 1.19.7-erlang-27.2.4-ubuntu-noble-20261024.1	amd64,arm64
 1.19.7-erlang-27.2.4-ubuntu-noble-20261110	amd64,arm64
-1.19.7-erlang-27.2.4-ubuntu-noble-20261110.1	amd64,arm64
+1.19.7-erlang-27.2.4-ubuntu-noble-20261110.1	amd64
 1.19.7-erlang-27.2.4-ubuntu-noble-20261120.1	amd64,arm64
 1.19.7-erlang-27.2.4-ubuntu-noble-20261214	amd64,arm64
 1.19.7-erlang-27.2.4-ubuntu-resolute-20261024.1	amd64,arm64
@@ -285770,7 +285770,7 @@
 1.19.7-erlang-28.0.4-ubuntu-jammy-20261110	amd64,arm64
 1.19.7-erlang-28.0.4-ubuntu-noble-20261024.1	amd64,arm64
 1.19.7-erlang-28.0.4-ubuntu-noble-20261110	amd64,arm64
-1.19.7-erlang-28.0.4-ubuntu-noble-20261110.1	amd64,arm64
+1.19.7-erlang-28.0.4-ubuntu-noble-20261110.1	amd64
 1.19.7-erlang-28.0.4-ubuntu-noble-20261120.1	amd64,arm64
 1.19.7-erlang-28.0.4-ubuntu-noble-20261214	amd64,arm64
 1.19.7-erlang-28.0.4-ubuntu-resolute-20261024.1	amd64,arm64
@@ -285805,7 +285805,7 @@
 1.19.7-erlang-28.1.1-ubuntu-jammy-20261110	amd64,arm64
 1.19.7-erlang-28.1.1-ubuntu-noble-20261024.1	amd64,arm64
 1.19.7-erlang-28.1.1-ubuntu-noble-20261110	amd64,arm64
-1.19.7-erlang-28.1.1-ubuntu-noble-20261110.1	amd64,arm64
+1.19.7-erlang-28.1.1-ubuntu-noble-20261110.1	amd64
 1.19.7-erlang-28.1.1-ubuntu-noble-20261120.1	amd64,arm64
 1.19.7-erlang-28.1.1-ubuntu-noble-20261214	amd64,arm64
 1.19.7-erlang-28.1.1-ubuntu-resolute-20261024.1	amd64,arm64
@@ -285840,7 +285840,7 @@
 1.19.7-erlang-28.2-ubuntu-jammy-20261110	amd64,arm64
 1.19.7-erlang-28.2-ubuntu-noble-20261024.1	amd64,arm64
 1.19.7-erlang-28.2-ubuntu-noble-20261110	amd64,arm64
-1.19.7-erlang-28.2-ubuntu-noble-20261110.1	amd64,arm64
+1.19.7-erlang-28.2-ubuntu-noble-20261110.1	amd64
 1.19.7-erlang-28.2-ubuntu-noble-20261120.1	amd64,arm64
 1.19.7-erlang-28.2-ubuntu-noble-20261214	amd64,arm64
 1.19.7-erlang-28.2-ubuntu-resolute-20261024.1	amd64,arm64
@@ -285875,7 +285875,7 @@
 1.19.7-erlang-28.3.3-ubuntu-jammy-20261110	amd64,arm64
 1.19.7-erlang-28.3.3-ubuntu-noble-20261024.1	amd64,arm64
 1.19.7-erlang-28.3.3-ubuntu-noble-20261110	amd64,arm64
-1.19.7-erlang-28.3.3-ubuntu-noble-20261110.1	amd64,arm64
+1.19.7-erlang-28.3.3-ubuntu-noble-20261110.1	amd64
 1.19.7-erlang-28.3.3-ubuntu-noble-20261120.1	amd64,arm64
 1.19.7-erlang-28.3.3-ubuntu-noble-20261214	amd64,arm64
 1.19.7-erlang-28.3.3-ubuntu-resolute-20261024.1	amd64,arm64
@@ -285957,7 +285957,7 @@
 1.19.7-erlang-28.5.0.8-ubuntu-jammy-20261110	amd64,arm64
 1.19.7-erlang-28.5.0.8-ubuntu-noble-20261024.1	amd64,arm64
 1.19.7-erlang-28.5.0.8-ubuntu-noble-20261110	amd64,arm64
-1.19.7-erlang-28.5.0.8-ubuntu-noble-20261110.1	amd64,arm64
+1.19.7-erlang-28.5.0.8-ubuntu-noble-20261110.1	amd64
 1.19.7-erlang-28.5.0.8-ubuntu-resolute-20261024.1	amd64,arm64
 1.19.7-erlang-28.5.0.8-ubuntu-resolute-20261105.1	amd64,arm64
 1.19.7-erlang-28.5.0.9-alpine-3.21.9	amd64,arm64
@@ -326932,7 +326932,7 @@
 1.5.3-erlang-20.3.8.8-ubuntu-trusty-20191217	
 1.5.3-erlang-20.3.8.8-ubuntu-xenial-20200326	
 1.5.3-erlang-20.3.8.9-alpine-3.11.6	
-1.5.3-erlang-20.3.8.9-alpine-3.12.0	amd64
+1.5.3-erlang-20.3.8.9-alpine-3.12.0	
 1.5.3-erlang-20.3.8.9-debian-bullseye-20210902	
 1.5.3-erlang-20.3.8.9-debian-bullseye-20210902-slim	
 1.5.3-erlang-20.3.8.9-debian-buster-20200511	
