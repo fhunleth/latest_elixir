@@ -19715,7 +19715,7 @@
 25.1.2.1-ubuntu-noble-20260917	amd64,arm64
 25.1.2.1-ubuntu-noble-20260930.1	amd64,arm64
 25.1.2.1-ubuntu-noble-20261024.1	amd64,arm64
-25.1.2.1-ubuntu-noble-20261110	amd64,arm64
+25.1.2.1-ubuntu-noble-20261110	
 25.1.2.1-ubuntu-noble-20261110.1	amd64,arm64
 25.1.2.1-ubuntu-noble-20261120.1	amd64,arm64
 25.1.2.1-ubuntu-noble-20261214	amd64,arm64
@@ -25689,7 +25689,7 @@
 26.1.2-ubuntu-noble-20260610	
 26.1.2-ubuntu-noble-20260730.1	
 26.1.2-ubuntu-noble-20260810	
-26.1.2-ubuntu-noble-20260905	
+26.1.2-ubuntu-noble-20260905	amd64,arm64
 26.1.2-ubuntu-noble-20260911	amd64,arm64
 26.1.2-ubuntu-noble-20260917	amd64,arm64
 26.1.2-ubuntu-noble-20260930.1	amd64,arm64
@@ -30053,7 +30053,7 @@
 27.0.1-ubuntu-resolute-20260707	
 27.0.1-ubuntu-resolute-20260724.1	
 27.0.1-ubuntu-resolute-20260811.1	
-27.0.1-ubuntu-resolute-20260901	
+27.0.1-ubuntu-resolute-20260901	amd64,arm64
 27.0.1-ubuntu-resolute-20260912	
 27.0.1-ubuntu-resolute-20260927	amd64,arm64
 27.0.1-ubuntu-resolute-20261006	amd64,arm64
