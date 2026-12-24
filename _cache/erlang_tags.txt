@@ -13677,7 +13677,7 @@
 24.2-alpine-3.21.7	
 24.2-alpine-3.22.2	
 24.2-alpine-3.22.3	
-24.2-alpine-3.22.4	
+24.2-alpine-3.22.4	amd64,arm64
 24.2-debian-bookworm-20250929	
 24.2-debian-bookworm-20250929-slim	
 24.2-debian-bookworm-20251020	
@@ -13790,7 +13790,7 @@
 24.2-ubuntu-noble-20251013	
 24.2-ubuntu-noble-20260113	
 24.2-ubuntu-noble-20260210.1	
-24.2-ubuntu-noble-20260217	
+24.2-ubuntu-noble-20260217	amd64
 24.2-ubuntu-noble-20260324	
 24.2-ubuntu-noble-20260410	
 24.2-ubuntu-noble-20260509.1	
@@ -28125,7 +28125,7 @@
 26.2.5.21-ubuntu-jammy-20260810	amd64,arm64
 26.2.5.21-ubuntu-jammy-20260930	amd64,arm64
 26.2.5.21-ubuntu-jammy-20261020	amd64,arm64
-26.2.5.21-ubuntu-jammy-20261110	amd64,arm64
+26.2.5.21-ubuntu-jammy-20261110	
 26.2.5.21-ubuntu-noble-20260410	
 26.2.5.21-ubuntu-noble-20260509.1	
 26.2.5.21-ubuntu-noble-20260610	
@@ -30009,7 +30009,7 @@
 27.0.1-ubuntu-jammy-20260810	
 27.0.1-ubuntu-jammy-20260930	amd64,arm64
 27.0.1-ubuntu-jammy-20261020	amd64,arm64
-27.0.1-ubuntu-jammy-20261110	amd64,arm64
+27.0.1-ubuntu-jammy-20261110	
 27.0.1-ubuntu-noble-20240605	
 27.0.1-ubuntu-noble-20240801	
 27.0.1-ubuntu-noble-20241009	
@@ -31780,7 +31780,7 @@
 27.3-ubuntu-jammy-20260509	
 27.3-ubuntu-noble-20250127	
 27.3-ubuntu-noble-20251001	
-27.3-ubuntu-noble-20251013	
+27.3-ubuntu-noble-20251013	arm64
 27.3-ubuntu-noble-20260113	
 27.3-ubuntu-noble-20260210.1	
 27.3-ubuntu-noble-20260217	
@@ -32763,7 +32763,7 @@
 27.3.4.19-ubuntu-jammy-20260810	amd64,arm64
 27.3.4.19-ubuntu-jammy-20260930	amd64,arm64
 27.3.4.19-ubuntu-jammy-20261020	amd64,arm64
-27.3.4.19-ubuntu-jammy-20261110	amd64,arm64
+27.3.4.19-ubuntu-jammy-20261110	
 27.3.4.19-ubuntu-noble-20260917	amd64,arm64
 27.3.4.19-ubuntu-noble-20260930.1	amd64,arm64
 27.3.4.19-ubuntu-noble-20261024.1	amd64,arm64
@@ -36805,7 +36805,7 @@
 29.0.5-debian-trixie-20260824-slim	amd64,arm64
 29.0.5-ubuntu-jammy-20260627	
 29.0.5-ubuntu-jammy-20260810	amd64,arm64
-29.0.5-ubuntu-noble-20260730.1	
+29.0.5-ubuntu-noble-20260730.1	amd64
 29.0.5-ubuntu-noble-20260810	amd64,arm64
 29.0.5-ubuntu-resolute-20260724.1	
 29.0.5-ubuntu-resolute-20260811.1	
