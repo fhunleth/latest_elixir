@@ -28136,7 +28136,7 @@
 26.2.5.21-ubuntu-noble-20260917	amd64,arm64
 26.2.5.21-ubuntu-noble-20260930.1	amd64,arm64
 26.2.5.21-ubuntu-noble-20261024.1	amd64,arm64
-26.2.5.21-ubuntu-noble-20261110	
+26.2.5.21-ubuntu-noble-20261110	amd64,arm64
 26.2.5.21-ubuntu-noble-20261110.1	amd64,arm64
 26.2.5.21-ubuntu-noble-20261120.1	amd64,arm64
 26.2.5.21-ubuntu-noble-20261214	amd64,arm64
@@ -35269,7 +35269,7 @@
 28.1.1-debian-trixie-20261104	amd64,arm64
 28.1.1-debian-trixie-20261104-slim	amd64,arm64
 28.1.1-debian-trixie-20261123	
-28.1.1-debian-trixie-20261123-slim	
+28.1.1-debian-trixie-20261123-slim	amd64,arm64
 28.1.1-debian-trixie-20261218	amd64,arm64
 28.1.1-debian-trixie-20261218-slim	amd64,arm64
 28.1.1-ubuntu-focal-20250404	
