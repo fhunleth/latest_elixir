@@ -32680,7 +32680,7 @@
 27.3.4.16-debian-trixie-20260803	
 27.3.4.16-debian-trixie-20260803-slim	
 27.3.4.16-debian-trixie-20260824	
-27.3.4.16-debian-trixie-20260824-slim	
+27.3.4.16-debian-trixie-20260824-slim	arm64
 27.3.4.16-ubuntu-jammy-20260627	
 27.3.4.16-ubuntu-jammy-20260810	amd64,arm64
 27.3.4.16-ubuntu-noble-20260730.1	
@@ -36220,7 +36220,7 @@
 28.4.3-ubuntu-resolute-20260927	amd64,arm64
 28.4.3-ubuntu-resolute-20261006	amd64,arm64
 28.4.3-ubuntu-resolute-20261024.1	amd64,arm64
-28.4.3-ubuntu-resolute-20261105.1	
+28.4.3-ubuntu-resolute-20261105.1	amd64,arm64
 28.4.3-ubuntu-resolute-20261123	amd64,arm64
 28.5-alpine-3.20.9	
 28.5-alpine-3.21.7	
