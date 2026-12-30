@@ -22462,7 +22462,7 @@
 25.3.2.2-debian-bookworm-20260505	
 25.3.2.2-debian-bookworm-20260505-slim	
 25.3.2.2-debian-bookworm-20260518	
-25.3.2.2-debian-bookworm-20260518-slim	
+25.3.2.2-debian-bookworm-20260518-slim	amd64,arm64
 25.3.2.2-debian-bookworm-20260610	
 25.3.2.2-debian-bookworm-20260610-slim	
 25.3.2.2-debian-bullseye-20230522	
@@ -34990,7 +34990,7 @@
 28.1-debian-bookworm-20250929	
 28.1-debian-bookworm-20250929-slim	
 28.1-debian-bookworm-20251020	
-28.1-debian-bookworm-20251020-slim	
+28.1-debian-bookworm-20251020-slim	amd64,arm64
 28.1-debian-bookworm-20251103	
 28.1-debian-bookworm-20251103-slim	
 28.1-debian-bookworm-20251117	
@@ -35015,7 +35015,7 @@
 28.1-debian-bookworm-20260505-slim	
 28.1-debian-bookworm-20260518	
 28.1-debian-bookworm-20260518-slim	
-28.1-debian-bookworm-20260610	
+28.1-debian-bookworm-20260610	amd64
 28.1-debian-bookworm-20260610-slim	
 28.1-debian-bullseye-20250908	
 28.1-debian-bullseye-20250908-slim	
